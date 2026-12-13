@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13",
+  "allowedDomains": [
+    "elkheta.com",
+    "madrasetnaplus.eg",
+    "hesas.eg",
+    "ekb.eg",
+    "moe.gov.eg"
+  ],
+  "linkSourceDomains": [
+    "elkheta.com"
+  ],
+  "bookmarks": [
+    {
+      "name": "منصة الخطة",
+      "url": "https://elkheta.com/"
+    },
+    {
+      "name": "مدرستنا بلس",
+      "url": "https://madrasetnaplus.eg/"
+    },
+    {
+      "name": "حصص مصر",
+      "url": "https://www.hesas.eg/home"
+    },
+    {
+      "name": "منصة ذاكر",
+      "url": "https://study.ekb.eg/"
+    },
+    {
+      "name": "بنك المعرفة المصري",
+      "url": "https://www.ekb.eg/"
+    },
+    {
+      "name": "بوابة المناهج",
+      "url": "https://lms.ekb.eg/"
+    },
+    {
+      "name": "البث المباشر",
+      "url": "https://stream.moe.gov.eg/"
+    },
+    {
+      "name": "وزارة التربية والتعليم",
+      "url": "https://moe.gov.eg/"
+    },
+    {
+      "name": "منصة التعليم المصري",
+      "url": "https://eduhub.moe.gov.eg/"
+    },
+    {
+      "name": "يوتيوب المعتمد",
+      "url": "dream://youtube"
+    }
+  ],
+  "youtubeChannels": [
+    {
+      "name": "قناة مدرستنا",
+      "url": "https://www.youtube.com/channel/UCnxju7_Ug6VbC6en6tBL6Aw",
+      "handle": "@madrasetnatv",
+      "channelId": "UCnxju7_Ug6VbC6en6tBL6Aw"
+    },
+    {
+      "name": "نوابغ التعليم",
+      "url": "https://www.youtube.com/@nawabegh_edu",
+      "handle": "@nawabegh_edu",
+      "channelId": null
+    },
+    {
+      "name": "السقا التعليمية — مستر محمد السقا",
+      "url": "https://www.youtube.com/@elsakaeducational",
+      "handle": "@elsakaeducational",
+      "channelId": null
+    },
+    {
+      "name": "مستر محمد ابراهيم",
+      "url": "https://www.youtube.com/@mstr_mhmd_ebrahim",
+      "handle": "@mstr_mhmd_ebrahim",
+      "channelId": null
+    },
+    {
+      "name": "شيكو ماث Chico Math — مستر شادي جمال",
+      "url": "https://www.youtube.com/@mr.shady_gamal",
+      "handle": "@mr.shady_gamal",
+      "channelId": null
+    },
+    {
+      "name": "Dalia Nagib Science",
+      "url": "https://www.youtube.com/@DrDaliaNagib",
+      "handle": "@DrDaliaNagib",
+      "channelId": null
+    },
+    {
+      "name": "مستر انجليزي — مستر مصطفى عوض",
+      "url": "https://www.youtube.com/@MostafaAwad",
+      "handle": "@MostafaAwad",
+      "channelId": null
+    },
+    {
+      "name": "Connect Plus channel (@modyahmednody)",
+      "url": "https://www.youtube.com/@modyahmednody",
+      "handle": "@modyahmednody",
+      "channelId": null
+    },
+    {
+      "name": "Geo Learn",
+      "url": "https://www.youtube.com/channel/UCs9DmV2Uf4BzOHeieQ95Hkw",
+      "handle": null,
+      "channelId": "UCs9DmV2Uf4BzOHeieQ95Hkw"
+    },
+    {
+      "name": "عالم الاكتشاف",
+      "url": "https://www.youtube.com/@عالمالاكتشاف-ظ4ن",
+      "handle": "@عالمالاكتشاف-ظ4ن",
+      "channelId": null
+    },
+    {
+      "name": "الوليد في اللغة العربية",
+      "url": "https://www.youtube.com/@walid-ben-del",
+      "handle": "@walid-ben-del",
+      "channelId": null
+    },
+    {
+      "name": "مدرسة العائلة المصرية",
+      "url": "https://www.youtube.com/@egyptianfamilyschool",
+      "handle": "@egyptianfamilyschool",
+      "channelId": null
+    },
+    {
+      "name": "مقهى الرياضيات",
+      "url": "https://www.youtube.com/channel/UCCkWbelCxhBCFx84hcorcHw",
+      "handle": null,
+      "channelId": "UCCkWbelCxhBCFx84hcorcHw"
+    },
+    {
+      "name": "ذاكرلي ماث — Mr Talaat Elghity",
+      "url": "https://www.youtube.com/@mr-talaat-elghity",
+      "handle": "@mr-talaat-elghity",
+      "channelId": null
+    },
+    {
+      "name": "العلوم ده حكاية مع مس منى عزام",
+      "url": "https://www.youtube.com/@mona_azzam",
+      "handle": "@mona_azzam",
+      "channelId": null
+    },
+    {
+      "name": "ميس سارة صابر | العلوم",
+      "url": "https://www.youtube.com/@missbiology93",
+      "handle": "@missbiology93",
+      "channelId": null
+    },
+    {
+      "name": "Super Science — Mrs Hend Ahmed",
+      "url": "https://www.youtube.com/@superscience2713",
+      "handle": "@superscience2713",
+      "channelId": null
+    },
+    {
+      "name": "افهم الدراسات الاجتماعية",
+      "url": "https://www.youtube.com/@افهم_الدراسات_الاجتماعية",
+      "handle": "@افهم_الدراسات_الاجتماعية",
+      "channelId": null
+    },
+    {
+      "name": "ميس شروق جابر",
+      "url": "https://www.youtube.com/channel/UCYSMttyS8o0vG5X3tPiRvug",
+      "handle": null,
+      "channelId": "UCYSMttyS8o0vG5X3tPiRvug"
+    },
+    {
+      "name": "ياللا نذاكر علوم شرعية — ا. مروة سعد",
+      "url": "https://www.youtube.com/channel/UCy2bLL7gg-858ulAoZIBRZg",
+      "handle": null,
+      "channelId": "UCy2bLL7gg-858ulAoZIBRZg"
+    },
+    {
+      "name": "شرعي مع إسماعيل عبادة",
+      "url": "https://www.youtube.com/@esmailahmed-fk6ct",
+      "handle": "@esmailahmed-fk6ct",
+      "channelId": null
+    },
+    {
+      "name": "الاستاذ محمد مختار دراز للمواد الشرعية",
+      "url": "https://www.youtube.com/channel/UC1xMmpJ7nWBzNQ3x7yNQbzQ",
+      "handle": null,
+      "channelId": "UC1xMmpJ7nWBzNQ3x7yNQbzQ"
+    },
+    {
+      "name": "أزهري وأفتخر للمواد الشرعية — عبدالغني على",
+      "url": "https://www.youtube.com/channel/UC8sPrEgXeiqIcTiWgGRungw",
+      "handle": null,
+      "channelId": "UC8sPrEgXeiqIcTiWgGRungw"
+    },
+    {
+      "name": "شرعي اون لاين – أ/ ابتسام السنباطي",
+      "url": "https://www.youtube.com/@ebtsamelsonbaty",
+      "handle": "@ebtsamelsonbaty",
+      "channelId": null
+    },
+    {
+      "name": "حركة وحرف في النحو والصرف — د. رضا السعدني",
+      "url": "https://www.youtube.com/@HarakaWaHarf",
+      "handle": "@HarakaWaHarf",
+      "channelId": null
+    },
+    {
+      "name": "قناة الأزهرى وشرح مواد اللغه العربيه — دكتور حمدي سعيد القنة",
+      "url": "https://www.youtube.com/channel/UC58Xz9ULNkw4hsH3x3PtVJg",
+      "handle": null,
+      "channelId": "UC58Xz9ULNkw4hsH3x3PtVJg"
+    },
+    {
+      "name": "اللغة العربية مع الأستاذ عبدالله فتحى",
+      "url": "https://www.youtube.com/c/abdullahfathy",
+      "handle": null,
+      "channelId": null
+    },
+    {
+      "name": "دحيح الماث — مستر محمد هاني",
+      "url": "https://www.youtube.com/@Da7ee7-Math",
+      "handle": "@Da7ee7-Math",
+      "channelId": null
+    },
+    {
+      "name": "اسلام وليد / Eslam Waled",
+      "url": "https://www.youtube.com/channel/UCVLN7D0ccCVg1MRQGd74Sqw",
+      "handle": null,
+      "channelId": "UCVLN7D0ccCVg1MRQGd74Sqw"
+    },
+    {
+      "name": "المنقذ يوسف محمد",
+      "url": "https://www.youtube.com/channel/UC44p-MUodZ9-m70qimWNM5w",
+      "handle": null,
+      "channelId": "UC44p-MUodZ9-m70qimWNM5w"
+    },
+    {
+      "name": "English with Yasmina — ياسمين إيهاب",
+      "url": "https://www.youtube.com/channel/UCfIIZAzw29WeTLIybbl4alg",
+      "handle": null,
+      "channelId": "UCfIIZAzw29WeTLIybbl4alg"
+    },
+    {
+      "name": "مستر أحمد حلمي",
+      "url": "https://www.youtube.com/channel/UCJPYxMS61wM1BmkEHNvmOhA",
+      "handle": "@mrahmedhelmyelhadary",
+      "channelId": "UCJPYxMS61wM1BmkEHNvmOhA"
+    },
+    {
+      "name": "Mr Amr Ahmed ICT",
+      "url": "https://www.youtube.com/@amrahmed2388",
+      "handle": "@amrahmed2388",
+      "channelId": null
+    },
+    {
+      "name": "Mahmoud Rashad Tech — مستر محمود رشاد",
+      "url": "https://www.youtube.com/@MahmoudRashadTech",
+      "handle": "@MahmoudRashadTech",
+      "channelId": null
+    },
+    {
+      "name": "Eng. Salah Ahmed - Technology",
+      "url": "https://www.youtube.com/@Salahology1",
+      "handle": "@Salahology1",
+      "channelId": null
+    },
+    {
+      "name": "العباقرة عربى",
+      "url": "https://www.youtube.com/@العباقرة-عربى-1",
+      "handle": "@العباقرة-عربى-1",
+      "channelId": null
+    },
+    {
+      "name": "محمد عبدالرحيم الجمل",
+      "url": "https://www.youtube.com/@محمدعبدالرحيم-الجمل",
+      "handle": "@محمدعبدالرحيم-الجمل",
+      "channelId": null
+    },
+    {
+      "name": "Fullmark In Math - عمر سلطان",
+      "url": "https://www.youtube.com/@2mr-omar-sultan",
+      "handle": "@2mr-omar-sultan",
+      "channelId": null
+    },
+    {
+      "name": "علوم بسهولة",
+      "url": "https://www.youtube.com/@oloombesohola",
+      "handle": "@oloombesohola",
+      "channelId": null
+    },
+    {
+      "name": "Ms.Bassant Ahmed",
+      "url": "https://www.youtube.com/@BassantAhmed198",
+      "handle": "@BassantAhmed198",
+      "channelId": null
+    },
+    {
+      "name": "المُعلِّم محمد وهبه",
+      "url": "https://www.youtube.com/@Mr.mohamedwahba",
+      "handle": "@Mr.mohamedwahba",
+      "channelId": null
+    },
+    {
+      "name": "ستيكي ديف | Sticky Dev",
+      "url": "https://www.youtube.com/@SickyDev",
+      "handle": "@SickyDev",
+      "channelId": null
+    },
+    {
+      "name": "Expert Academy",
+      "url": "https://www.youtube.com/@alhalwani",
+      "handle": "@alhalwani",
+      "channelId": null
+    },
+    {
+      "name": "مدرستي الإسلامية",
+      "url": "https://www.youtube.com/@MadrasatiIslamia",
+      "handle": "@MadrasatiIslamia",
+      "channelId": null
+    },
+    {
+      "name": "الرضوان في اللغة العربية",
+      "url": "https://www.youtube.com/@Mr.SaifRadwan",
+      "handle": "@Mr.SaifRadwan",
+      "channelId": null
+    },
+    {
+      "name": "السعيد في اللغة العربية",
+      "url": "https://www.youtube.com/@mrmoamensaid",
+      "handle": "@mrmoamensaid",
+      "channelId": null
+    },
+    {
+      "name": "م.محمد خالد البقري - Mohamed Khaled Elbakary",
+      "url": "https://www.youtube.com/@mohamedelbakary1",
+      "handle": "@mohamedelbakary1",
+      "channelId": null
+    },
+    {
+      "name": "Mr Joseph Safwat",
+      "url": "https://www.youtube.com/@El_Dinosaur",
+      "handle": "@El_Dinosaur",
+      "channelId": null
+    },
+    {
+      "name": "Miss Math and Science_ميس ماث وساينس",
+      "url": "https://www.youtube.com/@Miss-Math3km4e",
+      "handle": "@Miss-Math3km4e",
+      "channelId": null
+    },
+    {
+      "name": "Success in English | مستر محمود طارق",
+      "url": "https://www.youtube.com/@MR-Mahmoud-Tarek7",
+      "handle": "@MR-Mahmoud-Tarek7",
+      "channelId": null
+    },
+    {
+      "name": "حكاية و خريطة | أ. محمد ابو القمصان",
+      "url": "https://www.youtube.com/@aboelkomsan",
+      "handle": "@aboelkomsan",
+      "channelId": null
+    },
+    {
+      "name": "رشا فكار - ملكة النحو",
+      "url": "https://www.youtube.com/@رشافكار-ملكةالنحو",
+      "handle": "@رشافكار-ملكةالنحو",
+      "channelId": null
+    },
+    {
+      "name": "مرجناوي في اللغة العربية ــ Morgnawy in Arabic",
+      "url": "https://www.youtube.com/@Morganawy-1",
+      "handle": "@Morganawy-1",
+      "channelId": null
+    },
+    {
+      "name": "Mr Michael Mamdouh",
+      "url": "https://www.youtube.com/@kokomiko3521",
+      "handle": "@kokomiko3521",
+      "channelId": null
+    },
+    {
+      "name": "Mr Mazen Youssef",
+      "url": "https://www.youtube.com/@mrmazenyoussef",
+      "handle": "@mrmazenyoussef",
+      "channelId": null
+    },
+    {
+      "name": "Mr pola saad مستر بولا سعد",
+      "url": "https://www.youtube.com/@mrpolasaad",
+      "handle": "@mrpolasaad",
+      "channelId": null
+    },
+    {
+      "name": "احمد رمضان - Mr. Ahmed Ramadan",
+      "url": "https://www.youtube.com/@Mr.Ahmed-Ramadan",
+      "handle": "@Mr.Ahmed-Ramadan",
+      "channelId": null
+    },
+    {
+      "name": "MR Amer Timraz",
+      "url": "https://www.youtube.com/@AmerTimraz",
+      "handle": "@AmerTimraz",
+      "channelId": null
+    },
+    {
+      "name": "أكاديمية الشيخ الشربيني أحمد الشربيني الأزهرية",
+      "url": "https://www.youtube.com/@Elsherbini123",
+      "handle": "@Elsherbini123",
+      "channelId": null
+    },
+    {
+      "name": "مواد شرعية يا سيدنا - عبدالوهاب حجازي",
+      "url": "https://www.youtube.com/@abdelwahabhegazy9807",
+      "handle": "@abdelwahabhegazy9807",
+      "channelId": null
+    },
+    {
+      "name": "Abdulrhman Abouzaid",
+      "url": "https://www.youtube.com/@abdulrhmanabouzaid4462",
+      "handle": "@abdulrhmanabouzaid4462",
+      "channelId": null
+    },
+    {
+      "name": "الشربيني أكاديمي الأزهرية",
+      "url": "https://www.youtube.com/@ElsherbiniEdu99",
+      "handle": "@ElsherbiniEdu99",
+      "channelId": null
+    },
+    {
+      "name": "فهمنى شكرا",
+      "url": "https://www.youtube.com/@Fahmnyshokrn",
+      "handle": "@Fahmnyshokrn",
+      "channelId": null
+    }
+  ]
+}
