@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-14",
   "allowedDomains": [
     "elkheta.com",
@@ -2016,8 +2016,1402 @@
           "madhhab": null
         }
       ]
+    },
+    {
+      "id": "ucfkgmom3y3dwet0unbhbppa",
+      "name": "أ/ قناة سمير أبو ساري التعليمية",
+      "url": "https://www.youtube.com/channel/UCFKgmoM3y3dWet0uNbhbPpA",
+      "handle": null,
+      "channelId": "UCFKgmoM3y3dWet0uNbhbPpA",
+      "identifiers": [
+        "UCFKgmoM3y3dWet0uNbhbPpA",
+        "https://www.youtube.com/channel/UCFKgmoM3y3dWet0uNbhbPpA"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCFKgmoM3y3dWet0uNbhbPpA",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–3 عربي/رياضيات/دين، Math ‏2–3، ICT ‏4 و6",
+      "assignments": [
+        {
+          "grade": "grade1_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 عربي/رياضيات/دين، Math ‏2–3، ICT ‏4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 عربي/رياضيات/دين، Math ‏2–3، ICT ‏4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 عربي/رياضيات/دين، Math ‏2–3، ICT ‏4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mribrahimgad",
+      "name": "Mr.Ibrahim Gad المستر الفرفوش",
+      "url": "https://www.youtube.com/@mribrahimgad",
+      "handle": "@mribrahimgad",
+      "channelId": null,
+      "identifiers": [
+        "@mribrahimgad",
+        "https://www.youtube.com/@mribrahimgad"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mribrahimgad",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–6 English Connect/Plus + تأسيس، ويمتد للإعدادي",
+      "assignments": [
+        {
+          "grade": "grade1_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–6 English Connect/Plus + تأسيس، ويمتد للإعدادي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–6 English Connect/Plus + تأسيس، ويمتد للإعدادي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–6 English Connect/Plus + تأسيس، ويمتد للإعدادي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–6 English Connect/Plus + تأسيس، ويمتد للإعدادي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–6 English Connect/Plus + تأسيس، ويمتد للإعدادي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–6 English Connect/Plus + تأسيس، ويمتد للإعدادي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "uczuckdv2uu-oqtrn0c2vuw",
+      "name": "تعليم الإنجليزية with Faten",
+      "url": "https://www.youtube.com/channel/UCZUCkdv2uU--OQtrn0C2VUw",
+      "handle": null,
+      "channelId": "UCZUCkdv2uU--OQtrn0C2VUw",
+      "identifiers": [
+        "UCZUCkdv2uU--OQtrn0C2VUw",
+        "https://www.youtube.com/channel/UCZUCkdv2uU--OQtrn0C2VUw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCZUCkdv2uU--OQtrn0C2VUw",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. English ‏1 و2 و3 و6",
+      "assignments": [
+        {
+          "grade": "grade1_primary",
+          "subject": "all_subjects",
+          "subjectAr": "English ‏1 و2 و3 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "English ‏1 و2 و3 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "English ‏1 و2 و3 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "English ‏1 و2 و3 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mahmoud-kadri",
+      "name": "تعلم معى",
+      "url": "https://www.youtube.com/@mahmoud_kadri",
+      "handle": "@mahmoud_kadri",
+      "channelId": null,
+      "identifiers": [
+        "@mahmoud_kadri",
+        "https://www.youtube.com/@mahmoud_kadri"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mahmoud_kadri",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–4 رياضيات/English، دين 3",
+      "assignments": [
+        {
+          "grade": "grade1_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–4 رياضيات/English، دين 3",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–4 رياضيات/English، دين 3",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–4 رياضيات/English، دين 3",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "1–4 رياضيات/English، دين 3",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "eng-aymanmohy",
+      "name": "الماث فهم مش حفظ - ابتدائي لغات",
+      "url": "https://www.youtube.com/@eng.aymanmohy",
+      "handle": "@eng.aymanmohy",
+      "channelId": null,
+      "identifiers": [
+        "@eng.aymanmohy",
+        "https://www.youtube.com/@eng.aymanmohy"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@eng.aymanmohy",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. Math لغات 2 و3",
+      "assignments": [
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math لغات 2 و3",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math لغات 2 و3",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ucdg-kf4zdluf-kjfb05yhsg",
+      "name": "مستر /محمد عادل (ماث math)",
+      "url": "https://www.youtube.com/channel/UCDg-Kf4zdLuf_kjFB05yhSg",
+      "handle": null,
+      "channelId": "UCDg-Kf4zdLuf_kjFB05yhSg",
+      "identifiers": [
+        "UCDg-Kf4zdLuf_kjFB05yhSg",
+        "https://www.youtube.com/channel/UCDg-Kf4zdLuf_kjFB05yhSg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCDg-Kf4zdLuf_kjFB05yhSg",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. Math/رياضيات 1–4",
+      "assignments": [
+        {
+          "grade": "grade1_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math/رياضيات 1–4",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math/رياضيات 1–4",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math/رياضيات 1–4",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math/رياضيات 1–4",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "al-kateb1",
+      "name": "الكاتب أ/ يسري حسونه",
+      "url": "https://www.youtube.com/@al-kateb1",
+      "handle": "@al-kateb1",
+      "channelId": null,
+      "identifiers": [
+        "@al-kateb1",
+        "https://www.youtube.com/@al-kateb1"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@al-kateb1",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. عربي/نحو 2 و3 و4 و6",
+      "assignments": [
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "عربي/نحو 2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "عربي/نحو 2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "عربي/نحو 2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "عربي/نحو 2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ucskqgrnhne10-4nr0uxw5wq",
+      "name": "نصوص إستماع اللغة العربية للصفوف الأولى",
+      "url": "https://www.youtube.com/channel/UCSKqgRNHNE10_4Nr0uxW5wQ",
+      "handle": null,
+      "channelId": "UCSKqgRNHNE10_4Nr0uxW5wQ",
+      "identifiers": [
+        "UCSKqgRNHNE10_4Nr0uxW5wQ",
+        "https://www.youtube.com/channel/UCSKqgRNHNE10_4Nr0uxW5wQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCSKqgRNHNE10_4Nr0uxW5wQ",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. عربي 1–3 (نصوص استماع) — أغلب المحتوى قديم",
+      "assignments": [
+        {
+          "grade": "grade1_primary",
+          "subject": "all_subjects",
+          "subjectAr": "عربي 1–3 (نصوص استماع) — أغلب المحتوى قديم",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "عربي 1–3 (نصوص استماع) — أغلب المحتوى قديم",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "عربي 1–3 (نصوص استماع) — أغلب المحتوى قديم",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "dr-mo-elsayed-science",
+      "name": "Dr.MohamedElsayed- حدوتة علوم",
+      "url": "https://www.youtube.com/@dr.mo.elsayed-science",
+      "handle": "@dr.mo.elsayed-science",
+      "channelId": null,
+      "identifiers": [
+        "@dr.mo.elsayed-science",
+        "https://www.youtube.com/@dr.mo.elsayed-science"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@dr.mo.elsayed-science",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. علوم 4 و6",
+      "assignments": [
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "علوم 4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "علوم 4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "science-s-k5349",
+      "name": "Science.S.K",
+      "url": "https://www.youtube.com/@science.s.k5349",
+      "handle": "@science.s.k5349",
+      "channelId": null,
+      "identifiers": [
+        "@science.s.k5349",
+        "https://www.youtube.com/@science.s.k5349"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@science.s.k5349",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. Science ‏4 و6",
+      "assignments": [
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Science ‏4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Science ‏4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "cleverman-academy",
+      "name": "CleverMan Academy | الدراسات الاجتماعية",
+      "url": "https://www.youtube.com/@clevermanacademy",
+      "handle": "@clevermanacademy",
+      "channelId": null,
+      "identifiers": [
+        "@clevermanacademy",
+        "https://www.youtube.com/@clevermanacademy"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@clevermanacademy",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. دراسات 4 و5 و6",
+      "assignments": [
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "دراسات 4 و5 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "all_subjects",
+          "subjectAr": "دراسات 4 و5 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "دراسات 4 و5 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "basata-social",
+      "name": "دراسات ببساطة",
+      "url": "https://www.youtube.com/@basata_social",
+      "handle": "@basata_social",
+      "channelId": null,
+      "identifiers": [
+        "@basata_social",
+        "https://www.youtube.com/@basata_social"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@basata_social",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. دراسات 4–6",
+      "assignments": [
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "دراسات 4–6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "all_subjects",
+          "subjectAr": "دراسات 4–6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "دراسات 4–6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mr-emad-elsayed",
+      "name": "افهم تكنولوجيا Emad ELsayed",
+      "url": "https://www.youtube.com/@Mr.Emad.ELsayed",
+      "handle": "@Mr.Emad.ELsayed",
+      "channelId": null,
+      "identifiers": [
+        "@Mr.Emad.ELsayed",
+        "https://www.youtube.com/@Mr.Emad.ELsayed"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@Mr.Emad.ELsayed",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ICT ‏4 و6",
+      "assignments": [
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "ICT ‏4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "ICT ‏4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mr-amr-madany",
+      "name": "MATH-CLOUD:AMR MADANY",
+      "url": "https://www.youtube.com/@mr-amr-madany",
+      "handle": "@mr-amr-madany",
+      "channelId": null,
+      "identifiers": [
+        "@mr-amr-madany",
+        "https://www.youtube.com/@mr-amr-madany"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mr-amr-madany",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. Math ‏2 و3 و4 و6",
+      "assignments": [
+        {
+          "grade": "grade2_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math ‏2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math ‏2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math ‏2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "Math ‏2 و3 و4 و6",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mr-ahmed-hanafy",
+      "name": "العربي في الجيب | مستر أحمد حنفي",
+      "url": "https://www.youtube.com/@mr.ahmed_hanafy",
+      "handle": "@mr.ahmed_hanafy",
+      "channelId": null,
+      "identifiers": [
+        "@mr.ahmed_hanafy",
+        "https://www.youtube.com/@mr.ahmed_hanafy"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mr.ahmed_hanafy",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث: عربي + دين",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: عربي + دين",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: عربي + دين",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "droosarabia",
+      "name": "دروس عربية",
+      "url": "https://www.youtube.com/@droosarabia",
+      "handle": "@droosarabia",
+      "channelId": null,
+      "identifiers": [
+        "@droosarabia",
+        "https://www.youtube.com/@droosarabia"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@droosarabia",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث: عربي",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: عربي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: عربي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ag-math",
+      "name": "المؤسس في الرياضيات AG مستر احمد جابر",
+      "url": "https://www.youtube.com/@ag_math",
+      "handle": "@ag_math",
+      "channelId": null,
+      "identifiers": [
+        "@ag_math",
+        "https://www.youtube.com/@ag_math"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@ag_math",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث: رياضيات",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "yallanzakermath",
+      "name": "yallanzaker math يالانذاكر ماث",
+      "url": "https://www.youtube.com/@yallanzakermath",
+      "handle": "@yallanzakermath",
+      "channelId": null,
+      "identifiers": [
+        "@yallanzakermath",
+        "https://www.youtube.com/@yallanzakermath"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@yallanzakermath",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث لغات: Math",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث لغات: Math",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث لغات: Math",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "khaledhelal1",
+      "name": "Khaled Helal",
+      "url": "https://www.youtube.com/@khaledhelal1",
+      "handle": "@khaledhelal1",
+      "channelId": null,
+      "identifiers": [
+        "@khaledhelal1",
+        "https://www.youtube.com/@khaledhelal1"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@khaledhelal1",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ثالث: علوم",
+      "assignments": [
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "ثالث: علوم",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "dr-sciencesafaa",
+      "name": "Dr Science Safaa",
+      "url": "https://www.youtube.com/@dr.sciencesafaa",
+      "handle": "@dr.sciencesafaa",
+      "channelId": null,
+      "identifiers": [
+        "@dr.sciencesafaa",
+        "https://www.youtube.com/@dr.sciencesafaa"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@dr.sciencesafaa",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول لغات: Science",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول لغات: Science",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mrscience2",
+      "name": "mr.science2",
+      "url": "https://www.youtube.com/@mrscience2",
+      "handle": "@mrscience2",
+      "channelId": null,
+      "identifiers": [
+        "@mrscience2",
+        "https://www.youtube.com/@mrscience2"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mrscience2",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول لغات: Science",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول لغات: Science",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ez-english-mahmoud-helmy",
+      "name": "EZ_English_Mahmoud_Helmy",
+      "url": "https://www.youtube.com/@ez_english_mahmoud_helmy",
+      "handle": "@ez_english_mahmoud_helmy",
+      "channelId": null,
+      "identifiers": [
+        "@ez_english_mahmoud_helmy",
+        "https://www.youtube.com/@ez_english_mahmoud_helmy"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@ez_english_mahmoud_helmy",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث: English",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: English",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: English",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "khatwainenglish",
+      "name": "Khatwa in English - Hatem El Sherif",
+      "url": "https://www.youtube.com/@khatwainenglish",
+      "handle": "@khatwainenglish",
+      "channelId": null,
+      "identifiers": [
+        "@khatwainenglish",
+        "https://www.youtube.com/@khatwainenglish"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@khatwainenglish",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ثالث: English",
+      "assignments": [
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "ثالث: English",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "walaaelssruoji",
+      "name": "Walaaelssruoji",
+      "url": "https://www.youtube.com/@walaaelssruoji",
+      "handle": "@walaaelssruoji",
+      "channelId": null,
+      "identifiers": [
+        "@walaaelssruoji",
+        "https://www.youtube.com/@walaaelssruoji"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@walaaelssruoji",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث: دراسات",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: دراسات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: دراسات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mrmohamedkhedry",
+      "name": "مستر محمد خضري",
+      "url": "https://www.youtube.com/@mrmohamedkhedry",
+      "handle": "@mrmohamedkhedry",
+      "channelId": null,
+      "identifiers": [
+        "@mrmohamedkhedry",
+        "https://www.youtube.com/@mrmohamedkhedry"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mrmohamedkhedry",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث: حاسب/ICT",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: حاسب/ICT",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث: حاسب/ICT",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "madraset-elmarah",
+      "name": "مدرسة المرح",
+      "url": "https://www.youtube.com/@madraset.elmarah",
+      "handle": "@madraset.elmarah",
+      "channelId": null,
+      "identifiers": [
+        "@madraset.elmarah",
+        "https://www.youtube.com/@madraset.elmarah"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@madraset.elmarah",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول: دين (وكل المواد حسب وصفها)",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "أول: دين (وكل المواد حسب وصفها)",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "madrasetnasecondary",
+      "name": "مدرستنا3 (وزارة التربية والتعليم — ثانوي)",
+      "url": "https://www.youtube.com/@madrasetnasecondary",
+      "handle": "@madrasetnasecondary",
+      "channelId": null,
+      "identifiers": [
+        "@madrasetnasecondary",
+        "https://www.youtube.com/@madrasetnasecondary"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@madrasetnasecondary",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–3: جميع المواد + بكالوريا",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3: جميع المواد + بكالوريا",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohamedsalah-bassthalk",
+      "name": "بسطتهالك — أ. محمد صلاح",
+      "url": "https://www.youtube.com/@mohamedsalah.bassthalk",
+      "handle": "@mohamedsalah.bassthalk",
+      "channelId": null,
+      "identifiers": [
+        "@mohamedsalah.bassthalk",
+        "https://www.youtube.com/@mohamedsalah.bassthalk"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mohamedsalah.bassthalk",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–3: عربي",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3: عربي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "fullmarkinenglish",
+      "name": "Fullmark In English - عبدالحميد حامد",
+      "url": "https://www.youtube.com/@fullmarkinenglish",
+      "handle": "@fullmarkinenglish",
+      "channelId": null,
+      "identifiers": [
+        "@fullmarkinenglish",
+        "https://www.youtube.com/@fullmarkinenglish"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@fullmarkinenglish",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–3: إنجليزي",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3: إنجليزي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "osamasaadallah",
+      "name": "الرياضيات مع اسامة سعدالله",
+      "url": "https://www.youtube.com/@osamasaadallah",
+      "handle": "@osamasaadallah",
+      "channelId": null,
+      "identifiers": [
+        "@osamasaadallah",
+        "https://www.youtube.com/@osamasaadallah"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@osamasaadallah",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–3: رياضيات",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3: رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "physicsmahmoudmagdy",
+      "name": "Mahmoud magdy — م. محمود مجدي",
+      "url": "https://www.youtube.com/@physicsmahmoudmagdy",
+      "handle": "@physicsmahmoudmagdy",
+      "channelId": null,
+      "identifiers": [
+        "@physicsmahmoudmagdy",
+        "https://www.youtube.com/@physicsmahmoudmagdy"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@physicsmahmoudmagdy",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 2 بكالوريا و3: فيزياء",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "2 بكالوريا و3: فيزياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "doctor-physics",
+      "name": "الدكتور في الفيزياء - دكتور كيرلس",
+      "url": "https://www.youtube.com/@doctor.physics",
+      "handle": "@doctor.physics",
+      "channelId": null,
+      "identifiers": [
+        "@doctor.physics",
+        "https://www.youtube.com/@doctor.physics"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@doctor.physics",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 2–3: فيزياء",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "2–3: فيزياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "khaledsakr8181",
+      "name": "خالد صقر",
+      "url": "https://www.youtube.com/@khaledsakr8181",
+      "handle": "@khaledsakr8181",
+      "channelId": null,
+      "identifiers": [
+        "@khaledsakr8181",
+        "https://www.youtube.com/@khaledsakr8181"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@khaledsakr8181",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1–3: كيمياء + علوم متكاملة 1ث",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3: كيمياء + علوم متكاملة 1ث",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "geomagedemam",
+      "name": "Geo maged emam — جيو ماجد إمام",
+      "url": "https://www.youtube.com/@Geomagedemam",
+      "handle": "@Geomagedemam",
+      "channelId": null,
+      "identifiers": [
+        "@Geomagedemam",
+        "https://www.youtube.com/@Geomagedemam"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@Geomagedemam",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1 علوم متكاملة، 3 أحياء وجيولوجيا",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1 علوم متكاملة، 3 أحياء وجيولوجيا",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "gohary",
+      "name": "Ahmed ElGohary - د.أحمد الجوهري",
+      "url": "https://www.youtube.com/@Gohary",
+      "handle": "@Gohary",
+      "channelId": null,
+      "identifiers": [
+        "@Gohary",
+        "https://www.youtube.com/@Gohary"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@Gohary",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 2–3: أحياء",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "2–3: أحياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mrnadergeorge",
+      "name": "Mr Nader George — نادر جورج",
+      "url": "https://www.youtube.com/@MrNaderGeorge",
+      "handle": "@MrNaderGeorge",
+      "channelId": null,
+      "identifiers": [
+        "@MrNaderGeorge",
+        "https://www.youtube.com/@MrNaderGeorge"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@MrNaderGeorge",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1: تاريخ",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1: تاريخ",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "gomaaelsayed",
+      "name": "القيصر - Gomaa El Sayed",
+      "url": "https://www.youtube.com/@GomaaElSayed",
+      "handle": "@GomaaElSayed",
+      "channelId": null,
+      "identifiers": [
+        "@GomaaElSayed",
+        "https://www.youtube.com/@GomaaElSayed"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@GomaaElSayed",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 2–3: جغرافيا",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "2–3: جغرافيا",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "osamaelgabry8344",
+      "name": "الجابري في علم النفس والفلسفة",
+      "url": "https://www.youtube.com/@osamaelgabry8344",
+      "handle": "@osamaelgabry8344",
+      "channelId": null,
+      "identifiers": [
+        "@osamaelgabry8344",
+        "https://www.youtube.com/@osamaelgabry8344"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@osamaelgabry8344",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1 فلسفة ومنطق، 2 علم نفس واجتماع",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1 فلسفة ومنطق، 2 علم نفس واجتماع",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mr-abanob",
+      "name": "المبدع في المواد الفلسفية — أ/ أبانوب ثروت",
+      "url": "https://www.youtube.com/@mr.abanob",
+      "handle": "@mr.abanob",
+      "channelId": null,
+      "identifiers": [
+        "@mr.abanob",
+        "https://www.youtube.com/@mr.abanob"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mr.abanob",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1 بكالوريا: فلسفة ومنطق/علم نفس",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1 بكالوريا: فلسفة ومنطق/علم نفس",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "nadereldesoky",
+      "name": "دكتور نادر الدسوقي التعليمية",
+      "url": "https://www.youtube.com/@nadereldesoky",
+      "handle": "@nadereldesoky",
+      "channelId": null,
+      "identifiers": [
+        "@nadereldesoky",
+        "https://www.youtube.com/@nadereldesoky"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@nadereldesoky",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 1 فلسفة ومنطق، 2 علم نفس واجتماع",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1 فلسفة ومنطق، 2 علم نفس واجتماع",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ucumbbn3staxtbc6muehhhbg",
+      "name": "موزاتوون Mozatoon",
+      "url": "https://www.youtube.com/channel/UCUMbBn3STaxtbC6Muehhhbg",
+      "handle": null,
+      "channelId": "UCUMbBn3STaxtbC6Muehhhbg",
+      "identifiers": [
+        "UCUMbBn3STaxtbC6Muehhhbg",
+        "https://www.youtube.com/channel/UCUMbBn3STaxtbC6Muehhhbg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCUMbBn3STaxtbC6Muehhhbg",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ابتدائي أزهري 4–6: قرآن/عربي/دين",
+      "assignments": [
+        {
+          "grade": "primary_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "ابتدائي أزهري 4–6: قرآن/عربي/دين",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "al-azharlessons",
+      "name": "المعين الأزهري — أ/ السيد سالم",
+      "url": "https://www.youtube.com/@al-azharlessons",
+      "handle": "@al-azharlessons",
+      "channelId": null,
+      "identifiers": [
+        "@al-azharlessons",
+        "https://www.youtube.com/@al-azharlessons"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@al-azharlessons",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. أول وثالث إعدادي أزهري نحو، ثانوي أزهري نحو/أدب",
+      "assignments": [
+        {
+          "grade": "prep_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث إعدادي أزهري نحو، ثانوي أزهري نحو/أدب",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "أول وثالث إعدادي أزهري نحو، ثانوي أزهري نحو/أدب",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "alfushaabosohaib",
+      "name": "العربية الفصحى - أبو صهيب محمد عادل",
+      "url": "https://www.youtube.com/@alfushaabosohaib",
+      "handle": "@alfushaabosohaib",
+      "channelId": null,
+      "identifiers": [
+        "@alfushaabosohaib",
+        "https://www.youtube.com/@alfushaabosohaib"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@alfushaabosohaib",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ثالث إعدادي أزهري: نحو",
+      "assignments": [
+        {
+          "grade": "prep_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "ثالث إعدادي أزهري: نحو",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ibnmailku",
+      "name": "ابن مالك — أ/ جميلة السيد",
+      "url": "https://www.youtube.com/@ibnmailku",
+      "handle": "@ibnmailku",
+      "channelId": null,
+      "identifiers": [
+        "@ibnmailku",
+        "https://www.youtube.com/@ibnmailku"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@ibnmailku",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ثالث إعدادي أزهري صرف، عربي أزهري إعدادي–ثانوي",
+      "assignments": [
+        {
+          "grade": "prep_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "ثالث إعدادي أزهري صرف، عربي أزهري إعدادي–ثانوي",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "ثالث إعدادي أزهري صرف، عربي أزهري إعدادي–ثانوي",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ucfsqrgopec0ba0jnxylvt7g",
+      "name": "مرعي بتاع الشرعي — أ/ محمود مرعي",
+      "url": "https://www.youtube.com/channel/UCfSQRGOPEc0Ba0JnXylvt7g",
+      "handle": null,
+      "channelId": "UCfSQRGOPEc0Ba0JnXylvt7g",
+      "identifiers": [
+        "UCfSQRGOPEc0Ba0JnXylvt7g",
+        "https://www.youtube.com/channel/UCfSQRGOPEc0Ba0JnXylvt7g"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCfSQRGOPEc0Ba0JnXylvt7g",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ثالث إعدادي أزهري توحيد، ثانوي أزهري شرعي",
+      "assignments": [
+        {
+          "grade": "prep_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "ثالث إعدادي أزهري توحيد، ثانوي أزهري شرعي",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "ثالث إعدادي أزهري توحيد، ثانوي أزهري شرعي",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ucjffljaex02yc2ac9f-cf3w",
+      "name": "منصة أزهر وان التعليمية",
+      "url": "https://www.youtube.com/channel/UCJFfLJaeX02YC2ac9F_CF3w",
+      "handle": null,
+      "channelId": "UCJFfLJaeX02YC2ac9F_CF3w",
+      "identifiers": [
+        "UCJFfLJaeX02YC2ac9F_CF3w",
+        "https://www.youtube.com/channel/UCJFfLJaeX02YC2ac9F_CF3w"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCJFfLJaeX02YC2ac9F_CF3w",
+      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. ثانوي أزهري: عربي/شرعي/ثقافي",
+      "assignments": [
+        {
+          "grade": "secondary_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي أزهري: عربي/شرعي/ثقافي",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "jlRMg1oHP5PsADdIHFErMYdGZbEug6R7SlkO5/wk8u8AROQCy5BWeEZ7GQwzxlFeQmiozz6n7uhB9DCIcXM8Dw=="
+  "signature": "Av0NDmuWhqVpYKPIWrGQpWiPnJFJIAE20ooprVQjA7q2Iu/mR5UgJETmGHZlVCJ9D0AJCiFfb+Sfxkp14LpYCg=="
 }
