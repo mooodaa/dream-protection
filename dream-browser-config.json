@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-13",
   "allowedDomains": [
     "elkheta.com",
@@ -432,5 +432,6 @@
       "handle": "@Fahmnyshokrn",
       "channelId": null
     }
-  ]
+  ],
+  "allowApprovedShorts": true
 }
