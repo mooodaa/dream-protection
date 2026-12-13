@@ -1,6 +1,7 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.7.0/DreamBrowser.exe",
-  "sha256": "fc5b383ba49cd33817cbdd151593278c4c3f384668e97d8fa42c92588f479d7d",
-  "notes": "متصفح دريم التعليمي — جميع الحقوق محفوظة وحصرية لدريم"
+  "version": "1.7.5",
+  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.7.5/DreamBrowser.exe",
+  "sha256": "39f3ec371c8c8ea44207ea44c5c97d410664fd490df88797fd18af6fbdd4720e",
+  "notes": "زر فحص تحديث البرنامج مع رسالة واضحة لنتيجة الفحص، وبحث القنوات المعتمدة وفتح ملفات PDF والوورد",
+  "signature": "3Av3zkuKeXNI5HfDaquqjnpsBXYCkC5zTrlN2YQ++COURVHA0m8469S/yeCZW16z+8B3eZybCQ4pnZA4T6+aAQ=="
 }
