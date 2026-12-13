@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-13",
+  "version": 4,
+  "updatedAt": "2026-12-14",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -55,383 +55,1969 @@
   ],
   "youtubeChannels": [
     {
+      "id": "madrasetna",
       "name": "قناة مدرستنا",
       "url": "https://www.youtube.com/channel/UCnxju7_Ug6VbC6en6tBL6Aw",
       "handle": "@madrasetnatv",
-      "channelId": "UCnxju7_Ug6VbC6en6tBL6Aw"
+      "channelId": "UCnxju7_Ug6VbC6en6tBL6Aw",
+      "identifiers": [
+        "UCnxju7_Ug6VbC6en6tBL6Aw",
+        "@madrasetnatv",
+        "https://www.youtube.com/channel/UCnxju7_Ug6VbC6en6tBL6Aw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=hs_6oRkpgzE",
+      "notes": "Official Ministry of Education channel, grades 4-9; not Azhari shar'i curriculum.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "nawabegh",
       "name": "نوابغ التعليم",
       "url": "https://www.youtube.com/@nawabegh_edu",
       "handle": "@nawabegh_edu",
-      "channelId": null
+      "channelId": "UCgaJdwxe9qEmiFGYwGY9Jyw",
+      "identifiers": [
+        "@nawabegh_edu",
+        "https://www.youtube.com/@nawabegh_edu"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=-ef6n24VAbg",
+      "notes": "Organized by track/subject/grade.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "science",
+          "subjectAr": "Science",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "religion_islamic",
+          "subjectAr": "تربية دينية إسلامية",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "elsaka",
       "name": "السقا التعليمية — مستر محمد السقا",
       "url": "https://www.youtube.com/@elsakaeducational",
       "handle": "@elsakaeducational",
-      "channelId": null
+      "channelId": "UCnLGGOg9zX9d5brwt722hNQ",
+      "identifiers": [
+        "@elsakaeducational",
+        "https://www.youtube.com/@elsakaeducational"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=M5LYU8rO5tQ",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "mohamed-ibrahim",
       "name": "مستر محمد ابراهيم",
       "url": "https://www.youtube.com/@mstr_mhmd_ebrahim",
       "handle": "@mstr_mhmd_ebrahim",
-      "channelId": null
+      "channelId": "UC5R1mBnI_v0qiwCfmVqNkRw",
+      "identifiers": [
+        "@mstr_mhmd_ebrahim",
+        "https://www.youtube.com/@mstr_mhmd_ebrahim"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=4ukaPuQS6GQ",
+      "notes": "Math/science Arabic.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "chico-math",
       "name": "شيكو ماث Chico Math — مستر شادي جمال",
       "url": "https://www.youtube.com/@mr.shady_gamal",
       "handle": "@mr.shady_gamal",
-      "channelId": null
+      "channelId": "UCzaqwD_YU1bX4fzfq7MRj0A",
+      "identifiers": [
+        "@mr.shady_gamal",
+        "https://www.youtube.com/@mr.shady_gamal"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=HcnGsU81hx8",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "dalia-nagib",
       "name": "Dalia Nagib Science",
       "url": "https://www.youtube.com/@DrDaliaNagib",
       "handle": "@DrDaliaNagib",
-      "channelId": null
+      "channelId": "UCS1YW6mjwPhAQL0jpLgIgCg",
+      "identifiers": [
+        "@DrDaliaNagib",
+        "https://www.youtube.com/@DrDaliaNagib"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=yNBWS1Ab998",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "science",
+          "subjectAr": "Science",
+          "track": "languages",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "science",
+          "subjectAr": "Science",
+          "track": "languages",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "mostafa-awad",
       "name": "مستر انجليزي — مستر مصطفى عوض",
       "url": "https://www.youtube.com/@MostafaAwad",
       "handle": "@MostafaAwad",
-      "channelId": null
+      "channelId": "UClkf2zTnLqFJeYlrRpKnl3w",
+      "identifiers": [
+        "@MostafaAwad",
+        "https://www.youtube.com/@MostafaAwad"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=rIsYmKwK_SU",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "english",
+          "subjectAr": "English Connect",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "connect-plus-mody",
       "name": "Connect Plus channel (@modyahmednody)",
       "url": "https://www.youtube.com/@modyahmednody",
       "handle": "@modyahmednody",
-      "channelId": null
+      "channelId": "UCcW1r0C3zaYSjXYrEZGrbJw",
+      "identifiers": [
+        "@modyahmednody",
+        "https://www.youtube.com/@modyahmednody"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=MLZEq-gChjI",
+      "notes": "Official display name not verified; show name from channel page.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "english_plus",
+          "subjectAr": "English Connect Plus",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "geo-learn",
       "name": "Geo Learn",
       "url": "https://www.youtube.com/channel/UCs9DmV2Uf4BzOHeieQ95Hkw",
       "handle": null,
-      "channelId": "UCs9DmV2Uf4BzOHeieQ95Hkw"
+      "channelId": "UCs9DmV2Uf4BzOHeieQ95Hkw",
+      "identifiers": [
+        "UCs9DmV2Uf4BzOHeieQ95Hkw",
+        "https://www.youtube.com/channel/UCs9DmV2Uf4BzOHeieQ95Hkw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCs9DmV2Uf4BzOHeieQ95Hkw",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "discovery-world",
       "name": "عالم الاكتشاف",
       "url": "https://www.youtube.com/@عالمالاكتشاف-ظ4ن",
       "handle": "@عالمالاكتشاف-ظ4ن",
-      "channelId": null
+      "channelId": "UCldPryIpWbTlw0rGmznEPFg",
+      "identifiers": [
+        "@عالمالاكتشاف-ظ4ن",
+        "https://www.youtube.com/@عالمالاكتشاف-ظ4ن"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=hpob2F6AQFM",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "walid-ben-del",
       "name": "الوليد في اللغة العربية",
       "url": "https://www.youtube.com/@walid-ben-del",
       "handle": "@walid-ben-del",
-      "channelId": null
+      "channelId": "UCjGlqCzD135Ohd1OTRZ2l5Q",
+      "identifiers": [
+        "@walid-ben-del",
+        "https://www.youtube.com/@walid-ben-del"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=1uXp1gVIDz0",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "egyptian-family-school",
       "name": "مدرسة العائلة المصرية",
       "url": "https://www.youtube.com/@egyptianfamilyschool",
       "handle": "@egyptianfamilyschool",
-      "channelId": null
+      "channelId": "UCwWGYJmuvdVO7eausnBqivg",
+      "identifiers": [
+        "@egyptianfamilyschool",
+        "https://www.youtube.com/@egyptianfamilyschool"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=JcVDtzOxnDQ",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "math-cafe",
       "name": "مقهى الرياضيات",
       "url": "https://www.youtube.com/channel/UCCkWbelCxhBCFx84hcorcHw",
       "handle": null,
-      "channelId": "UCCkWbelCxhBCFx84hcorcHw"
+      "channelId": "UCCkWbelCxhBCFx84hcorcHw",
+      "identifiers": [
+        "UCCkWbelCxhBCFx84hcorcHw",
+        "https://www.youtube.com/channel/UCCkWbelCxhBCFx84hcorcHw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/playlist?list=PLlqM7BIRXOWfGTNms9KgoCDY5vuDkqXJF",
+      "notes": "Check updated to new curriculum.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "talaat-elghity",
       "name": "ذاكرلي ماث — Mr Talaat Elghity",
       "url": "https://www.youtube.com/@mr-talaat-elghity",
       "handle": "@mr-talaat-elghity",
-      "channelId": null
+      "channelId": "UCYgw7cyiskRRZE_NqCpKnJA",
+      "identifiers": [
+        "@mr-talaat-elghity",
+        "https://www.youtube.com/@mr-talaat-elghity"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=I213I3J3I8U",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "mona-azzam",
       "name": "العلوم ده حكاية مع مس منى عزام",
       "url": "https://www.youtube.com/@mona_azzam",
       "handle": "@mona_azzam",
-      "channelId": null
+      "channelId": "UC4LGdRyXJeb65usoxVs7oiw",
+      "identifiers": [
+        "@mona_azzam",
+        "https://www.youtube.com/@mona_azzam"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=L9kENwZZHC8",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "sara-saber",
       "name": "ميس سارة صابر | العلوم",
       "url": "https://www.youtube.com/@missbiology93",
       "handle": "@missbiology93",
-      "channelId": null
+      "channelId": "UCoV6JP_fbYWM2GndDUXX8QQ",
+      "identifiers": [
+        "@missbiology93",
+        "https://www.youtube.com/@missbiology93"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=cJcPTvX8eh0",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "super-science",
       "name": "Super Science — Mrs Hend Ahmed",
       "url": "https://www.youtube.com/@superscience2713",
       "handle": "@superscience2713",
-      "channelId": null
+      "channelId": "UChi3rV2FBkeix_n9pOwgyiQ",
+      "identifiers": [
+        "@superscience2713",
+        "https://www.youtube.com/@superscience2713"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=palnEus4AzY",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "science",
+          "subjectAr": "Science",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "efham-studies",
       "name": "افهم الدراسات الاجتماعية",
       "url": "https://www.youtube.com/@افهم_الدراسات_الاجتماعية",
       "handle": "@افهم_الدراسات_الاجتماعية",
-      "channelId": null
+      "channelId": "UC3sFH-Ca6jt4345icHdehTg",
+      "identifiers": [
+        "@افهم_الدراسات_الاجتماعية",
+        "https://www.youtube.com/@افهم_الدراسات_الاجتماعية"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=338yopuUKLI",
+      "notes": "Teacher name appears Zayed/Hassan; rely on handle.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "shrouk-gaber",
       "name": "ميس شروق جابر",
       "url": "https://www.youtube.com/channel/UCYSMttyS8o0vG5X3tPiRvug",
       "handle": null,
-      "channelId": "UCYSMttyS8o0vG5X3tPiRvug"
+      "channelId": "UCYSMttyS8o0vG5X3tPiRvug",
+      "identifiers": [
+        "UCYSMttyS8o0vG5X3tPiRvug",
+        "https://www.youtube.com/channel/UCYSMttyS8o0vG5X3tPiRvug"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=j5VAtfR1ySE",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "yalla-nazaker",
       "name": "ياللا نذاكر علوم شرعية — ا. مروة سعد",
       "url": "https://www.youtube.com/channel/UCy2bLL7gg-858ulAoZIBRZg",
       "handle": null,
-      "channelId": "UCy2bLL7gg-858ulAoZIBRZg"
+      "channelId": "UCy2bLL7gg-858ulAoZIBRZg",
+      "identifiers": [
+        "UCy2bLL7gg-858ulAoZIBRZg",
+        "https://www.youtube.com/channel/UCy2bLL7gg-858ulAoZIBRZg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=agQj3gDHzNM",
+      "notes": "Azhari shar'i incl. Hanafi/Shafi'i fiqh, tajweed.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "tafsir",
+          "subjectAr": "تفسير",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "hadith",
+          "subjectAr": "حديث",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "tawhid",
+          "subjectAr": "توحيد",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "sira",
+          "subjectAr": "سيرة",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": "shafii"
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": "hanafi"
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "tajweed",
+          "subjectAr": "تجويد",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "esmail-abada",
       "name": "شرعي مع إسماعيل عبادة",
       "url": "https://www.youtube.com/@esmailahmed-fk6ct",
       "handle": "@esmailahmed-fk6ct",
-      "channelId": null
+      "channelId": "UCFx6_RT6ILEJ-kLl-urqjQQ",
+      "identifiers": [
+        "@esmailahmed-fk6ct",
+        "https://www.youtube.com/@esmailahmed-fk6ct"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=zEVq871ITKA",
+      "notes": "Tafsir/tawhid.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "tafsir",
+          "subjectAr": "تفسير",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "tawhid",
+          "subjectAr": "توحيد",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "daraz",
       "name": "الاستاذ محمد مختار دراز للمواد الشرعية",
       "url": "https://www.youtube.com/channel/UC1xMmpJ7nWBzNQ3x7yNQbzQ",
       "handle": null,
-      "channelId": "UC1xMmpJ7nWBzNQ3x7yNQbzQ"
+      "channelId": "UC1xMmpJ7nWBzNQ3x7yNQbzQ",
+      "identifiers": [
+        "UC1xMmpJ7nWBzNQ3x7yNQbzQ",
+        "https://www.youtube.com/channel/UC1xMmpJ7nWBzNQ3x7yNQbzQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=XGBrWLWI9tU",
+      "notes": "Shafi'i fiqh grade 2 Azhari 2027 series.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": "shafii"
+        }
+      ]
     },
     {
+      "id": "azhari-waftakher",
       "name": "أزهري وأفتخر للمواد الشرعية — عبدالغني على",
       "url": "https://www.youtube.com/channel/UC8sPrEgXeiqIcTiWgGRungw",
       "handle": null,
-      "channelId": "UC8sPrEgXeiqIcTiWgGRungw"
+      "channelId": "UC8sPrEgXeiqIcTiWgGRungw",
+      "identifiers": [
+        "UC8sPrEgXeiqIcTiWgGRungw",
+        "https://www.youtube.com/channel/UC8sPrEgXeiqIcTiWgGRungw"
+      ],
+      "evidenceUrl": "https://www.facebook.com/groups/636072203410244/permalink/2837612606589515/",
+      "notes": "Identity verified; grade-2 Maliki evidence indirect (post, term 2 playlists).",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": "hanafi"
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": "shafii"
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": "maliki"
+        }
+      ]
     },
     {
+      "id": "ebtsam-sonbaty",
       "name": "شرعي اون لاين – أ/ ابتسام السنباطي",
       "url": "https://www.youtube.com/@ebtsamelsonbaty",
       "handle": "@ebtsamelsonbaty",
-      "channelId": null
+      "channelId": "UCMHE0z7562zPjx7iSaMvmjA",
+      "identifiers": [
+        "@ebtsamelsonbaty",
+        "https://www.youtube.com/@ebtsamelsonbaty"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=daHTi7JU9dk",
+      "notes": "Older/weaker tajweed alternative.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "tajweed",
+          "subjectAr": "تجويد",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "haraka-wa-harf",
       "name": "حركة وحرف في النحو والصرف — د. رضا السعدني",
       "url": "https://www.youtube.com/@HarakaWaHarf",
       "handle": "@HarakaWaHarf",
-      "channelId": null
+      "channelId": "UCUt3THpPQhfv3UtBp_SBIyg",
+      "identifiers": [
+        "@HarakaWaHarf",
+        "https://www.youtube.com/@HarakaWaHarf"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=qD_pzAvOH6g",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "nahw",
+          "subjectAr": "نحو",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "sarf",
+          "subjectAr": "صرف",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "hamdi-qanna",
       "name": "قناة الأزهرى وشرح مواد اللغه العربيه — دكتور حمدي سعيد القنة",
       "url": "https://www.youtube.com/channel/UC58Xz9ULNkw4hsH3x3PtVJg",
       "handle": null,
-      "channelId": "UC58Xz9ULNkw4hsH3x3PtVJg"
+      "channelId": "UC58Xz9ULNkw4hsH3x3PtVJg",
+      "identifiers": [
+        "UC58Xz9ULNkw4hsH3x3PtVJg",
+        "https://www.youtube.com/channel/UC58Xz9ULNkw4hsH3x3PtVJg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC58Xz9ULNkw4hsH3x3PtVJg",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "nahw",
+          "subjectAr": "نحو",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "sarf",
+          "subjectAr": "صرف",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "abdullah-fathy",
       "name": "اللغة العربية مع الأستاذ عبدالله فتحى",
       "url": "https://www.youtube.com/c/abdullahfathy",
       "handle": null,
-      "channelId": null
+      "channelId": "UCiicZdm39l-NRmrft07MsFg",
+      "identifiers": [
+        "https://www.youtube.com/c/abdullahfathy"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=shDgAWeaqa0",
+      "notes": "Legacy URL youtube.com/c/abdullahfathy verified in research; handle/ID not captured.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "nahw",
+          "subjectAr": "نحو",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "mutalaa_nusus",
+          "subjectAr": "مطالعة ونصوص",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "da7ee7-math",
       "name": "دحيح الماث — مستر محمد هاني",
       "url": "https://www.youtube.com/@Da7ee7-Math",
       "handle": "@Da7ee7-Math",
-      "channelId": null
+      "channelId": "UCesffB9-8nB9tuWAJ-Po7NA",
+      "identifiers": [
+        "@Da7ee7-Math",
+        "https://www.youtube.com/@Da7ee7-Math"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=j5W-cJu7w0w",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "eslam-waled",
       "name": "اسلام وليد / Eslam Waled",
       "url": "https://www.youtube.com/channel/UCVLN7D0ccCVg1MRQGd74Sqw",
       "handle": null,
-      "channelId": "UCVLN7D0ccCVg1MRQGd74Sqw"
+      "channelId": "UCVLN7D0ccCVg1MRQGd74Sqw",
+      "identifiers": [
+        "UCVLN7D0ccCVg1MRQGd74Sqw",
+        "https://www.youtube.com/channel/UCVLN7D0ccCVg1MRQGd74Sqw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=BiQMM1RgJRQ",
+      "notes": "",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "monqez-youssef",
       "name": "المنقذ يوسف محمد",
       "url": "https://www.youtube.com/channel/UC44p-MUodZ9-m70qimWNM5w",
       "handle": null,
-      "channelId": "UC44p-MUodZ9-m70qimWNM5w"
+      "channelId": "UC44p-MUodZ9-m70qimWNM5w",
+      "identifiers": [
+        "UC44p-MUodZ9-m70qimWNM5w",
+        "https://www.youtube.com/channel/UC44p-MUodZ9-m70qimWNM5w"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=NwdN9NvmPE8",
+      "notes": "Channel page lists exact evidence title; handle not captured.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "religion_islamic",
+          "subjectAr": "تربية دينية إسلامية",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "arabic_general",
+          "subjectAr": "عربي عام",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "english-yasmina",
       "name": "English with Yasmina — ياسمين إيهاب",
       "url": "https://www.youtube.com/channel/UCfIIZAzw29WeTLIybbl4alg",
       "handle": null,
-      "channelId": "UCfIIZAzw29WeTLIybbl4alg"
+      "channelId": "UCfIIZAzw29WeTLIybbl4alg",
+      "identifiers": [
+        "UCfIIZAzw29WeTLIybbl4alg",
+        "https://www.youtube.com/channel/UCfIIZAzw29WeTLIybbl4alg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=KHZJpbqrzhM",
+      "notes": "Channel page lists exact evidence title; handle not captured.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "english",
+          "subjectAr": "English",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "ahmed-helmy",
       "name": "مستر أحمد حلمي",
       "url": "https://www.youtube.com/channel/UCJPYxMS61wM1BmkEHNvmOhA",
       "handle": "@mrahmedhelmyelhadary",
-      "channelId": "UCJPYxMS61wM1BmkEHNvmOhA"
+      "channelId": "UCJPYxMS61wM1BmkEHNvmOhA",
+      "identifiers": [
+        "UCJPYxMS61wM1BmkEHNvmOhA",
+        "@mrahmedhelmyelhadary",
+        "https://www.youtube.com/channel/UCJPYxMS61wM1BmkEHNvmOhA"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=thN8M9MYRSY",
+      "notes": "Channel page lists exact evidence title.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "english",
+          "subjectAr": "English",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "english",
+          "subjectAr": "English",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "amr-ahmed-ict",
       "name": "Mr Amr Ahmed ICT",
       "url": "https://www.youtube.com/@amrahmed2388",
       "handle": "@amrahmed2388",
-      "channelId": null
+      "channelId": "UCokRx7uTgvT7zVoX5IdipEg",
+      "identifiers": [
+        "@amrahmed2388",
+        "https://www.youtube.com/@amrahmed2388"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=rKy1CQpFMcU",
+      "notes": "Handle in evidence description; channel ID not captured.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "mahmoud-rashad",
       "name": "Mahmoud Rashad Tech — مستر محمود رشاد",
       "url": "https://www.youtube.com/@MahmoudRashadTech",
       "handle": "@MahmoudRashadTech",
-      "channelId": null
+      "channelId": "UCUc4fj9rB2x7ZZABYIf5hIw",
+      "identifiers": [
+        "@MahmoudRashadTech",
+        "https://www.youtube.com/@MahmoudRashadTech"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=TDpR8zYzTm8",
+      "notes": "Handle verified via his other video descriptions/channel page; ID not captured.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "salahology",
       "name": "Eng. Salah Ahmed - Technology",
       "url": "https://www.youtube.com/@Salahology1",
       "handle": "@Salahology1",
-      "channelId": null
+      "channelId": "UCkbGkohIa0Fi7Zl0TLH791g",
+      "identifiers": [
+        "@Salahology1",
+        "https://www.youtube.com/@Salahology1"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=J-ZuZrEvwwc",
+      "notes": "Handle in evidence description; channel ID not captured.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "abakera",
       "name": "العباقرة عربى",
       "url": "https://www.youtube.com/@العباقرة-عربى-1",
       "handle": "@العباقرة-عربى-1",
-      "channelId": null
+      "channelId": "UCyyHlblWhxE62MLMizy7WBw",
+      "identifiers": [
+        "@العباقرة-عربى-1",
+        "https://www.youtube.com/@العباقرة-عربى-1"
+      ],
+      "evidenceUrl": "http://www.youtube.com/playlist?list=PLUWxjkoYP05s",
+      "notes": "Name confirmed in playlist; handle mentions conflicting. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @العباقرة-عربى-1; Channel ID was not visible and remains null. Name difference: expected/research name was «العباقرة عربى — عاطف عبد اللطيف»; current verified display name is «العباقرة عربى».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "gamal-arabic",
       "name": "محمد عبدالرحيم الجمل",
       "url": "https://www.youtube.com/@محمدعبدالرحيم-الجمل",
       "handle": "@محمدعبدالرحيم-الجمل",
-      "channelId": null
+      "channelId": "UC9oo_OS27NFA1SYCHL0W19A",
+      "identifiers": [
+        "@محمدعبدالرحيم-الجمل",
+        "https://www.youtube.com/@محمدعبدالرحيم-الجمل"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=25Ohg7_tr-s",
+      "notes": "Name in description; look-alike channels in search. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @محمدعبدالرحيم-الجمل; Channel ID was not visible and remains null.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "support",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "fullmark-math",
       "name": "Fullmark In Math - عمر سلطان",
       "url": "https://www.youtube.com/@2mr-omar-sultan",
       "handle": "@2mr-omar-sultan",
-      "channelId": null
+      "channelId": "UC8-vPrk5H1tMBxzY9Oe2udQ",
+      "identifiers": [
+        "@2mr-omar-sultan",
+        "https://www.youtube.com/@2mr-omar-sultan"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=q1XXYW8usz0",
+      "notes": "Different Full Mark in Math channel exists. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @2mr-omar-sultan; Channel ID was not visible and remains null. Name difference: expected/research name was «Fullmark In Math — مستر عمر سلطان»; current verified display name is «Fullmark In Math - عمر سلطان».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "science-easy-badr",
       "name": "علوم بسهولة",
       "url": "https://www.youtube.com/@oloombesohola",
       "handle": "@oloombesohola",
-      "channelId": null
+      "channelId": "UCijgiZAfrmRJkCgh-ogNtOQ",
+      "identifiers": [
+        "@oloombesohola",
+        "https://www.youtube.com/@oloombesohola"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=4F9fHgAwer0",
+      "notes": "Social handle in description is not YouTube handle. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @oloombesohola; Channel ID was not visible and remains null. Name difference: expected/research name was «علوم بسهولة — مستر بدر محمد»; current verified display name is «علوم بسهولة».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "science",
+          "subjectAr": "علوم",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "english-unlocked",
       "name": "Ms.Bassant Ahmed",
       "url": "https://www.youtube.com/@BassantAhmed198",
       "handle": "@BassantAhmed198",
-      "channelId": null
+      "channelId": "UCX5bU7eGKzlY-VyfcvA5EWA",
+      "identifiers": [
+        "@BassantAhmed198",
+        "https://www.youtube.com/@BassantAhmed198"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=qtKCj7BtmIU",
+      "notes": "Generic name. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @BassantAhmed198; Channel ID was not visible and remains null. Name difference: expected/research name was «English Unlocked — ميس بسنت أحمد»; current verified display name is «Ms.Bassant Ahmed».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "english",
+          "subjectAr": "English Connect",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "wahba-studies",
       "name": "المُعلِّم محمد وهبه",
       "url": "https://www.youtube.com/@Mr.mohamedwahba",
       "handle": "@Mr.mohamedwahba",
-      "channelId": null
+      "channelId": "UCeeLurqCkYmhAox1safyEBg",
+      "identifiers": [
+        "@Mr.mohamedwahba",
+        "https://www.youtube.com/@Mr.mohamedwahba"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=AkJ6Gsij6Go",
+      "notes": "High confusion risk with other Mohamed Wahba channels. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @Mr.mohamedwahba; Channel ID was not visible and remains null. Name difference: expected/research name was «الأستاذ محمد وهبة»; current verified display name is «المُعلِّم محمد وهبه».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "sticky-dev",
       "name": "ستيكي ديف | Sticky Dev",
       "url": "https://www.youtube.com/@SickyDev",
       "handle": "@SickyDev",
-      "channelId": null
+      "channelId": "UCiKGbwasCzo7s6coGH-30lA",
+      "identifiers": [
+        "@SickyDev",
+        "https://www.youtube.com/@SickyDev"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=iT5O7jPjR_k",
+      "notes": "Name confirmed in evidence videos; no handle/ID captured. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @SickyDev; Channel ID was not visible and remains null. Name difference: expected/research name was «Sticky Dev / ستيكي ديف»; current verified display name is «ستيكي ديف | Sticky Dev».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "expert-academy-ict",
       "name": "Expert Academy",
       "url": "https://www.youtube.com/@alhalwani",
       "handle": "@alhalwani",
-      "channelId": null
+      "channelId": "UC_6SAyk_hpaNOts6S5wm6qQ",
+      "identifiers": [
+        "@alhalwani",
+        "https://www.youtube.com/@alhalwani"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=aojopT17Gf4",
+      "notes": "Generic name. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @alhalwani; Channel ID was not visible and remains null. Name difference: expected/research name was «Expert Academy — Eng. Ayman Mahmoud»; current verified display name is «Expert Academy».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "languages",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "madrasati-islamic",
       "name": "مدرستي الإسلامية",
       "url": "https://www.youtube.com/@MadrasatiIslamia",
       "handle": "@MadrasatiIslamia",
-      "channelId": null
+      "channelId": "UCKfXHBz77BJbJVVhjbbMwug",
+      "identifiers": [
+        "@MadrasatiIslamia",
+        "https://www.youtube.com/@MadrasatiIslamia"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=u943t8gt4Gw",
+      "notes": "Not Ministry Madrasetna; social handles are not YouTube handle. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @MadrasatiIslamia; Channel ID was not visible and remains null.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "religion_islamic",
+          "subjectAr": "تربية دينية إسلامية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "radwan",
       "name": "الرضوان في اللغة العربية",
       "url": "https://www.youtube.com/@Mr.SaifRadwan",
       "handle": "@Mr.SaifRadwan",
-      "channelId": null
+      "channelId": "UCvvF_CgTPle4qOuAmZC1v7w",
+      "identifiers": [
+        "@Mr.SaifRadwan",
+        "https://www.youtube.com/@Mr.SaifRadwan"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=pdr13FqpIKc",
+      "notes": "Name confirmed; no handle/ID captured. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @Mr.SaifRadwan; Channel ID was not visible and remains null. Name difference: expected/research name was «الرضوان — أ/ سيف رضوان»; current verified display name is «الرضوان في اللغة العربية».",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "religion_islamic",
+          "subjectAr": "تربية دينية إسلامية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "arabic_general",
+          "subjectAr": "عربي عام",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "moamen-saeed",
       "name": "السعيد في اللغة العربية",
       "url": "https://www.youtube.com/@mrmoamensaid",
       "handle": "@mrmoamensaid",
-      "channelId": null
+      "channelId": "UCs45gtCURPd3AQzC40QM74w",
+      "identifiers": [
+        "@mrmoamensaid",
+        "https://www.youtube.com/@mrmoamensaid"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=X4wjRzR8ULI",
+      "notes": "Brand name not in evidence video. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @mrmoamensaid; Channel ID was not visible and remains null. Name difference: expected/research name was «مؤمن سعيد / السعيد في اللغة العربية»; current verified display name is «السعيد في اللغة العربية».",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "bakry-math",
       "name": "م.محمد خالد البقري - Mohamed Khaled Elbakary",
       "url": "https://www.youtube.com/@mohamedelbakary1",
       "handle": "@mohamedelbakary1",
-      "channelId": null
+      "channelId": "UC5g9WjBfj3vy_zTlyM_orAg",
+      "identifiers": [
+        "@mohamedelbakary1",
+        "https://www.youtube.com/@mohamedelbakary1"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=6VoWY3HYleE",
+      "notes": "Name confirmed; search returned unrelated singer channel. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @mohamedelbakary1; Channel ID was not visible and remains null. Name difference: expected/research name was «محمد خالد البقري»; current verified display name is «م.محمد خالد البقري - Mohamed Khaled Elbakary».",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "arabic",
+          "priority": "primary",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "joseph-safwat",
       "name": "Mr Joseph Safwat",
       "url": "https://www.youtube.com/@El_Dinosaur",
       "handle": "@El_Dinosaur",
-      "channelId": null
+      "channelId": "UCVkCB532-lVA2Ry2OenOWRQ",
+      "identifiers": [
+        "@El_Dinosaur",
+        "https://www.youtube.com/@El_Dinosaur"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=ytzCnnj4rzs",
+      "notes": "Instagram handle is not YouTube handle. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @El_Dinosaur; Channel ID was not visible and remains null.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "miss-math-science",
       "name": "Miss Math and Science_ميس ماث وساينس",
       "url": "https://www.youtube.com/@Miss-Math3km4e",
       "handle": "@Miss-Math3km4e",
-      "channelId": null
+      "channelId": "UCHppv4qfourz5w3wtbN4xdQ",
+      "identifiers": [
+        "@Miss-Math3km4e",
+        "https://www.youtube.com/@Miss-Math3km4e"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=R3BhEjZuIlM",
+      "notes": "Generic name. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @Miss-Math3km4e; Channel ID was not visible and remains null. Name difference: expected/research name was «Miss Math and Science»; current verified display name is «Miss Math and Science_ميس ماث وساينس».",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "science",
+          "subjectAr": "Science",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "mahmoud-tarek",
       "name": "Success in English | مستر محمود طارق",
       "url": "https://www.youtube.com/@MR-Mahmoud-Tarek7",
       "handle": "@MR-Mahmoud-Tarek7",
-      "channelId": null
+      "channelId": "UC8-9m2KcPdhrzQUs5efWPzw",
+      "identifiers": [
+        "@MR-Mahmoud-Tarek7",
+        "https://www.youtube.com/@MR-Mahmoud-Tarek7"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=sFkgdbXz2eE",
+      "notes": "Brand confirmed; no handle/ID. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @MR-Mahmoud-Tarek7; Channel ID was not visible and remains null. Name difference: expected/research name was «Mr Mahmoud Tarek»; current verified display name is «Success in English | مستر محمود طارق».",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "english",
+          "subjectAr": "English",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "hekaya-kharita",
       "name": "حكاية و خريطة | أ. محمد ابو القمصان",
       "url": "https://www.youtube.com/@aboelkomsan",
       "handle": "@aboelkomsan",
-      "channelId": null
+      "channelId": "UCOdz9rfj7N-bHLt1WrvdIgw",
+      "identifiers": [
+        "@aboelkomsan",
+        "https://www.youtube.com/@aboelkomsan"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=_wrq7Lv50eQ",
+      "notes": "Channel name in description; no handle/ID. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @aboelkomsan; Channel ID was not visible and remains null. Name difference: expected/research name was «حكاية وخريطة — مستر محمد أبو القمصان»; current verified display name is «حكاية و خريطة | أ. محمد ابو القمصان».",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "social_studies",
+          "subjectAr": "دراسات اجتماعية",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "rasha-fakkar",
       "name": "رشا فكار - ملكة النحو",
       "url": "https://www.youtube.com/@رشافكار-ملكةالنحو",
       "handle": "@رشافكار-ملكةالنحو",
-      "channelId": null
+      "channelId": "UCZeReRXmG8wy9J6uUDZB90Q",
+      "identifiers": [
+        "@رشافكار-ملكةالنحو",
+        "https://www.youtube.com/@رشافكار-ملكةالنحو"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=4rYNyPI6Wfs",
+      "notes": "Single matching video; ambiguity risk. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @رشافكار-ملكةالنحو; Channel ID was not visible and remains null. Name difference: expected/research name was «رشا فكار»; current verified display name is «رشا فكار - ملكة النحو».",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "religion_islamic",
+          "subjectAr": "تربية دينية إسلامية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "marganawy",
       "name": "مرجناوي في اللغة العربية ــ Morgnawy in Arabic",
       "url": "https://www.youtube.com/@Morganawy-1",
       "handle": "@Morganawy-1",
-      "channelId": null
+      "channelId": "UCxWbbHf2zKLUUaGRjMFbE9w",
+      "identifiers": [
+        "@Morganawy-1",
+        "https://www.youtube.com/@Morganawy-1"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=7GQHmL_vBuU",
+      "notes": "Name confirmed; no handle/ID. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @Morganawy-1; Channel ID was not visible and remains null. Name difference: expected/research name was «مستر عبدالرحمن المرجناوي»; current verified display name is «مرجناوي في اللغة العربية ــ Morgnawy in Arabic».",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "religion_islamic",
+          "subjectAr": "تربية دينية إسلامية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "michael-mamdouh",
       "name": "Mr Michael Mamdouh",
       "url": "https://www.youtube.com/@kokomiko3521",
       "handle": "@kokomiko3521",
-      "channelId": null
+      "channelId": "UCFftoPvIhO6Bt0766Q5Z_gQ",
+      "identifiers": [
+        "@kokomiko3521",
+        "https://www.youtube.com/@kokomiko3521"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=-FSDX7LbCdI",
+      "notes": "Name confirmed; no handle/ID. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @kokomiko3521; Channel ID was not visible and remains null. Name difference: expected/research name was «مستر مايكل ممدوح»; current verified display name is «Mr Michael Mamdouh».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "math",
+          "subjectAr": "Math",
+          "track": "languages",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "mazen-youssef",
       "name": "Mr Mazen Youssef",
       "url": "https://www.youtube.com/@mrmazenyoussef",
       "handle": "@mrmazenyoussef",
-      "channelId": null
+      "channelId": "UCIuJ0OPEYl53q0SDT0INNLw",
+      "identifiers": [
+        "@mrmazenyoussef",
+        "https://www.youtube.com/@mrmazenyoussef"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=OFaCmfTI4B8",
+      "notes": "Linktree not usable as channel proof. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @mrmazenyoussef; Channel ID was not visible and remains null. Name difference: expected/research name was «مستر مازن يوسف»; current verified display name is «Mr Mazen Youssef».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "science",
+          "subjectAr": "Science",
+          "track": "languages",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "paula-saad",
       "name": "Mr pola saad مستر بولا سعد",
       "url": "https://www.youtube.com/@mrpolasaad",
       "handle": "@mrpolasaad",
-      "channelId": null
+      "channelId": "UCst-3lHs5Iqghi3ZfPJZGtw",
+      "identifiers": [
+        "@mrpolasaad",
+        "https://www.youtube.com/@mrpolasaad"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=YhQ7AClXTGU",
+      "notes": "Spelling variants increase impersonator risk. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @mrpolasaad; Channel ID was not visible and remains null. Name difference: expected/research name was «مستر بولا سعد / Mr. Paula Saad»; current verified display name is «Mr pola saad مستر بولا سعد».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "science",
+          "subjectAr": "Science",
+          "track": "languages",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "ahmed-ramadan-english",
       "name": "احمد رمضان - Mr. Ahmed Ramadan",
       "url": "https://www.youtube.com/@Mr.Ahmed-Ramadan",
       "handle": "@Mr.Ahmed-Ramadan",
-      "channelId": null
+      "channelId": "UCsc1JZbcHeJ-EFPTI3iNawg",
+      "identifiers": [
+        "@Mr.Ahmed-Ramadan",
+        "https://www.youtube.com/@Mr.Ahmed-Ramadan"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=UriqJTLAtng",
+      "notes": "Common name; high impersonator risk. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @Mr.Ahmed-Ramadan; Channel ID was not visible and remains null. Name difference: expected/research name was «مستر أحمد رمضان»; current verified display name is «احمد رمضان - Mr. Ahmed Ramadan».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "english",
+          "subjectAr": "English",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "amer-temraz",
       "name": "MR Amer Timraz",
       "url": "https://www.youtube.com/@AmerTimraz",
       "handle": "@AmerTimraz",
-      "channelId": null
+      "channelId": "UClUsd27hJ-OoVTvWJR-kazQ",
+      "identifiers": [
+        "@AmerTimraz",
+        "https://www.youtube.com/@AmerTimraz"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=4e5VoreUdyI",
+      "notes": "Older ICT Arabic alternative. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @AmerTimraz; Channel ID was not visible and remains null. Name difference: expected/research name was «مستر عامر تمراز»; current verified display name is «MR Amer Timraz».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "ict",
+          "subjectAr": "ICT",
+          "track": "arabic",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "qurrat-ayn",
       "name": "أكاديمية الشيخ الشربيني أحمد الشربيني الأزهرية",
       "url": "https://www.youtube.com/@Elsherbini123",
       "handle": "@Elsherbini123",
-      "channelId": null
+      "channelId": "UC15PCuGvgRfF9Wp2LSQwGoQ",
+      "identifiers": [
+        "@Elsherbini123",
+        "https://www.youtube.com/@Elsherbini123"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=Ur4j5S7hXso",
+      "notes": "Brand/supervisor confirmed; may be same channel as الشربيني أكاديمي — unresolved without channel ID. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @Elsherbini123; Channel ID was not visible and remains null. Name difference: expected/research name was «أكاديمية قُرّة عين التعليمية»; current verified display name is «أكاديمية الشيخ الشربيني أحمد الشربيني الأزهرية».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "tafsir",
+          "subjectAr": "تفسير",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "hadith",
+          "subjectAr": "حديث",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "tawhid",
+          "subjectAr": "توحيد",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "sira",
+          "subjectAr": "سيرة",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "primary",
+          "madhhab": "shafii"
+        }
+      ]
     },
     {
+      "id": "hegazy-fiqh",
       "name": "مواد شرعية يا سيدنا - عبدالوهاب حجازي",
       "url": "https://www.youtube.com/@abdelwahabhegazy9807",
       "handle": "@abdelwahabhegazy9807",
-      "channelId": null
+      "channelId": "UCSGBRNVhtO9TdowsWbvbQFQ",
+      "identifiers": [
+        "@abdelwahabhegazy9807",
+        "https://www.youtube.com/@abdelwahabhegazy9807"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=sgZP1avSYDQ",
+      "notes": "Hanafi fiqh; name confirmed, no handle/ID. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @abdelwahabhegazy9807; Channel ID was not visible and remains null.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": "hanafi"
+        }
+      ]
     },
     {
+      "id": "azhar-academy-center",
       "name": "Abdulrhman Abouzaid",
       "url": "https://www.youtube.com/@abdulrhmanabouzaid4462",
       "handle": "@abdulrhmanabouzaid4462",
-      "channelId": null
+      "channelId": "UCnHC_8VWqGRoQ8w6RaVJi6g",
+      "identifiers": [
+        "@abdulrhmanabouzaid4462",
+        "https://www.youtube.com/@abdulrhmanabouzaid4462"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=_DYgR4S8Rf0",
+      "notes": "Weakest identity: name only as hashtag, empty description; confusion risk. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @abdulrhmanabouzaid4462; Channel ID was not visible and remains null. Name difference: expected/research name was «سنتر الأكاديمية الأزهرية»; current verified display name is «Abdulrhman Abouzaid».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "tawhid",
+          "subjectAr": "توحيد",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "sira",
+          "subjectAr": "سيرة",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "sherbiny-academy",
       "name": "الشربيني أكاديمي الأزهرية",
       "url": "https://www.youtube.com/@ElsherbiniEdu99",
       "handle": "@ElsherbiniEdu99",
-      "channelId": null
+      "channelId": "UCNhfsNtrb1F-LD_-AgSlyig",
+      "identifiers": [
+        "@ElsherbiniEdu99",
+        "https://www.youtube.com/@ElsherbiniEdu99"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=x_kFFQlixIM",
+      "notes": "Same supervisor as قرة عين; same-vs-separate channel unresolved. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @ElsherbiniEdu99; Channel ID was not visible and remains null. Name difference: expected/research name was «الشربيني أكاديمي»; current verified display name is «الشربيني أكاديمي الأزهرية».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "nahw",
+          "subjectAr": "نحو",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "sarf",
+          "subjectAr": "صرف",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_azhari",
+          "subject": "mutalaa_nusus",
+          "subjectAr": "مطالعة ونصوص",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     },
     {
+      "id": "fahmny-shukran",
       "name": "فهمنى شكرا",
       "url": "https://www.youtube.com/@Fahmnyshokrn",
       "handle": "@Fahmnyshokrn",
-      "channelId": null
+      "channelId": "UCSax3KmpyNw4x97HaD66elw",
+      "identifiers": [
+        "@Fahmnyshokrn",
+        "https://www.youtube.com/@Fahmnyshokrn"
+      ],
+      "evidenceUrl": "https://www.youtube.com/watch?v=QAAxs8wh59g",
+      "notes": "NEW Maliki candidate: باب النذر فقه مالكي تانية إعدادي أزهر ترم أول 2027. One Maliki video; name also used by primary math channel — identity unresolved. Identity verified 2026-12-13 in a live browser by opening the evidence video/playlist and clicking to the uploading channel page; verified handle @Fahmnyshokrn; Channel ID was not visible and remains null. Name difference: expected/research name was «فهمني شكرا»; current verified display name is «فهمنى شكرا».",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "fiqh",
+          "subjectAr": "فقه",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": "maliki"
+        }
+      ]
+    },
+    {
+      "id": "elkheta-junior4",
+      "name": "الخطة التعليمية - الرابع الابتدائي",
+      "url": "https://www.youtube.com/@elkheta-junior4",
+      "handle": "@elkheta-junior4",
+      "channelId": null,
+      "identifiers": [
+        "@elkheta-junior4",
+        "https://www.youtube.com/@elkheta-junior4"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elkheta-junior4",
+      "notes": "Elkheta channel added 2026-12-14 at Mohamed request; handle verified from official Elkheta replies/search results. Channel ID not verified, handle-only approval.",
+      "assignments": [
+        {
+          "grade": "grade4_primary",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elkheta-junior5",
+      "name": "الخطة التعليمية - الخامس الابتدائي",
+      "url": "https://www.youtube.com/@kheta-junior55",
+      "handle": "@kheta-junior55",
+      "channelId": null,
+      "identifiers": [
+        "@kheta-junior55",
+        "https://www.youtube.com/@kheta-junior55"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@kheta-junior55",
+      "notes": "Elkheta channel added 2026-12-14 at Mohamed request; handle verified from official Elkheta replies/search results. Channel ID not verified, handle-only approval.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elkheta-junior6",
+      "name": "الخطة التعليمية - السادس الابتدائي",
+      "url": "https://www.youtube.com/@kheta-junior6",
+      "handle": "@kheta-junior6",
+      "channelId": null,
+      "identifiers": [
+        "@kheta-junior6",
+        "https://www.youtube.com/@kheta-junior6"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@kheta-junior6",
+      "notes": "Elkheta channel added 2026-12-14 at Mohamed request; handle verified from official Elkheta replies/search results. Channel ID not verified, handle-only approval.",
+      "assignments": [
+        {
+          "grade": "grade6_primary",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elkheta-middle1",
+      "name": "الخطة التعليمية - الأول الإعدادي",
+      "url": "https://www.youtube.com/@elkheta-middle11",
+      "handle": "@elkheta-middle11",
+      "channelId": null,
+      "identifiers": [
+        "@elkheta-middle11",
+        "https://www.youtube.com/@elkheta-middle11"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elkheta-middle11",
+      "notes": "Elkheta channel added 2026-12-14 at Mohamed request; handle verified from official Elkheta replies/search results. Channel ID not verified, handle-only approval.",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elkheta-middle2",
+      "name": "الخطة التعليمية - الثاني الإعدادي",
+      "url": "https://www.youtube.com/@elkheta-middle22",
+      "handle": "@elkheta-middle22",
+      "channelId": null,
+      "identifiers": [
+        "@elkheta-middle22",
+        "https://www.youtube.com/@elkheta-middle22"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elkheta-middle22",
+      "notes": "Elkheta channel added 2026-12-14 at Mohamed request; handle verified from official Elkheta replies/search results. Channel ID not verified, handle-only approval.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elkheta-middle3",
+      "name": "الخطة التعليمية - الثالث الإعدادي",
+      "url": "https://www.youtube.com/@elkheta-middle33",
+      "handle": "@elkheta-middle33",
+      "channelId": null,
+      "identifiers": [
+        "@elkheta-middle33",
+        "https://www.youtube.com/@elkheta-middle33"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elkheta-middle33",
+      "notes": "Elkheta channel added 2026-12-14 at Mohamed request; handle verified from official Elkheta replies/search results. Channel ID not verified, handle-only approval.",
+      "assignments": [
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elkheta-seniors",
+      "name": "الخطة التعليمية - بكالوريا",
+      "url": "https://www.youtube.com/@elkheta-seniors",
+      "handle": "@elkheta-seniors",
+      "channelId": null,
+      "identifiers": [
+        "@elkheta-seniors",
+        "https://www.youtube.com/@elkheta-seniors"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elkheta-seniors",
+      "notes": "Elkheta channel added 2026-12-14 at Mohamed request; handle verified from official Elkheta replies/search results. Channel ID not verified, handle-only approval.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "primary",
+          "madhhab": null
+        }
+      ]
     }
   ],
-  "allowApprovedShorts": true
+  "allowApprovedShorts": true,
+  "signature": "jlRMg1oHP5PsADdIHFErMYdGZbEug6R7SlkO5/wk8u8AROQCy5BWeEZ7GQwzxlFeQmiozz6n7uhB9DCIcXM8Dw=="
 }
