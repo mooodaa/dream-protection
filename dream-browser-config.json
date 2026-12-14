@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updatedAt": "2026-12-14",
   "allowedDomains": [
     "elkheta.com",
@@ -16,7 +16,15 @@
     "azhar.gov.eg",
     "nt3lm.com",
     "mr-ehabelhattab.com",
-    "ehabdawoud.com"
+    "ehabdawoud.com",
+    "azhar.eg",
+    "sabboura.net",
+    "madrsah.com",
+    "drosat.com",
+    "dars.education",
+    "khososy.net",
+    "key2learn.net",
+    "ibnalazhar.com"
   ],
   "linkSourceDomains": [
     "elkheta.com"
@@ -121,6 +129,46 @@
     {
       "name": "المنصات التعليمية",
       "url": "https://moe.gov.eg/ar/educationalplatform/"
+    },
+    {
+      "name": "بوابة الأزهر الشريف",
+      "url": "https://www.azhar.eg/"
+    },
+    {
+      "name": "معًا نتعلم — الأزهر",
+      "url": "https://www.azhar.eg/learntogether"
+    },
+    {
+      "name": "حلقات مناهج الأزهر",
+      "url": "https://www.azhar.eg/learning"
+    },
+    {
+      "name": "سبّورة",
+      "url": "https://www.sabboura.net/"
+    },
+    {
+      "name": "مدرسة دوت كوم",
+      "url": "https://madrsah.com/"
+    },
+    {
+      "name": "دروسات",
+      "url": "https://drosat.com/"
+    },
+    {
+      "name": "دَرْس",
+      "url": "https://dars.education/"
+    },
+    {
+      "name": "خصوصي",
+      "url": "https://khososy.net/"
+    },
+    {
+      "name": "منصة الأزهر للتعليم قبل الجامعي",
+      "url": "https://key2learn.net/"
+    },
+    {
+      "name": "أكاديمية ابن الأزهر",
+      "url": "https://ibnalazhar.com/"
     }
   ],
   "youtubeChannels": [
@@ -4907,8 +4955,117 @@
           "madhhab": null
         }
       ]
+    },
+    {
+      "id": "elkheta-main-sec3",
+      "name": "الخطة التعليمية - الثالث الثانوي",
+      "url": "https://www.youtube.com/@elkheta-senior3",
+      "handle": "@elkheta-senior3",
+      "channelId": "UCw4oq-ZoBSXBLZID-4SaldA",
+      "identifiers": [
+        "@elkheta-senior3",
+        "UCw4oq-ZoBSXBLZID-4SaldA",
+        "https://www.youtube.com/c/elkheta"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elkheta-senior3",
+      "notes": "Elkheta main secondary channel (3rd secondary); verified active on channel page 2026-12-14 (encyclopedia stages 1-2).",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "الثالث الثانوي: كل المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ibrahim-tanany",
+      "name": "قناة الدكتور للمواد العربية — د. إبراهيم طناني",
+      "url": "https://www.youtube.com/@ibrahemtanany",
+      "handle": "@ibrahemtanany",
+      "channelId": null,
+      "identifiers": [
+        "@ibrahemtanany",
+        "https://www.youtube.com/@ibrahemtanany"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@ibrahemtanany",
+      "notes": "Azhari secondary Arabic subjects; channel description and recent videos verified 2026-12-14 (encyclopedia stage 3).",
+      "assignments": [
+        {
+          "grade": "secondary_azhari",
+          "subject": "arabic",
+          "subjectAr": "مواد عربية أزهرية",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "alshafii-alsaghir",
+      "name": "الشافعي الصغير - للمواد الشرعية أ. أبوبكر الشافعي",
+      "url": "https://www.youtube.com/channel/UC39Ps44b3Ae2Ah4pwJiMvbg",
+      "handle": null,
+      "channelId": "UC39Ps44b3Ae2Ah4pwJiMvbg",
+      "identifiers": [
+        "UC39Ps44b3Ae2Ah4pwJiMvbg",
+        "https://www.youtube.com/channel/UC39Ps44b3Ae2Ah4pwJiMvbg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC39Ps44b3Ae2Ah4pwJiMvbg",
+      "notes": "Azhari sharia subjects prep to secondary; channel description verified 2026-12-14, last post 2026-12-10 per encyclopedia stage 3.",
+      "assignments": [
+        {
+          "grade": "prep_azhari",
+          "subject": "fiqh",
+          "subjectAr": "مواد شرعية أزهرية",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_azhari",
+          "subject": "fiqh",
+          "subjectAr": "مواد شرعية أزهرية",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "haytham-gabr",
+      "name": "اللغة العربية مع هيثم جبر لطلاب الأزهر",
+      "url": "https://www.youtube.com/channel/UCVhDp-hVkYeQzoojUq3prUQ",
+      "handle": null,
+      "channelId": "UCVhDp-hVkYeQzoojUq3prUQ",
+      "identifiers": [
+        "UCVhDp-hVkYeQzoojUq3prUQ",
+        "https://www.youtube.com/channel/UCVhDp-hVkYeQzoojUq3prUQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCVhDp-hVkYeQzoojUq3prUQ",
+      "notes": "Azhari Arabic prep/secondary; recent videos verified on channel page 2026-12-14 (encyclopedia stage 3).",
+      "assignments": [
+        {
+          "grade": "prep_azhari",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية أزهرية",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_azhari",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية أزهرية",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "bWVLYyRbR8OVfbtny42rxSm3kcQBvJDDD60fIIUm/UEUUTouRJ7yKqtodB2u0kWV5/KkA0lbOfpL9vDc7I/BDA=="
+  "signature": "gxliLRh2hFBu9rEKe1ZIyXc8y5yF78BsMH61s4nB/qvdFcfSOabhP33z7rq4Vnx2t2UgqjPEeE+F4ZCyo4V5BQ=="
 }
