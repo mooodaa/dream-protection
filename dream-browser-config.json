@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "updatedAt": "2026-12-14",
   "allowedDomains": [
     "elkheta.com",
@@ -5103,8 +5103,55 @@
           "madhhab": null
         }
       ]
+    },
+    {
+      "id": "mh-qassem-nahw",
+      "name": "النحو البسيط مع محمد قاسم",
+      "url": "https://www.youtube.com/@mh-qassem",
+      "handle": "@mh-qassem",
+      "channelId": null,
+      "identifiers": [
+        "@mh-qassem",
+        "https://www.youtube.com/@mh-qassem"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@mh-qassem",
+      "notes": "Arabic language/grammar all stages; channel page verified 2026-12-14 (prep grammar lessons, governorate exam solutions, baccalaureate rhetoric revision), added with Mohamed explicit approval 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "prep1_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية ونحو: كل المراحل",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية ونحو: كل المراحل",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية ونحو: كل المراحل",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية ونحو: كل المراحل",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "iDBdPg9rWgfdY9aY1Fk3ODtTgDPS4dnursaeXCxrrXyhJUM6tWqQuDC5O7hpW8shkLAYfdeKTPpY3fLp0CcfAw=="
+  "signature": "/JI9ioZsLJE25FMIZUdYilFs/Ne7oq0MlvB7h6SYLGNBOsAsyW+JzlJKmptCBPGf6W8/GtZpbYm6PxaQI+YwAg=="
 }
