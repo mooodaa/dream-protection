@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.8.0/DreamBrowser.exe",
-  "sha256": "61ce2814e204db499dbd0d6c2c7c8de8409fb8cd651dc33b4526d3d96b5eb4dc",
-  "notes": "واجهة جديدة: فيديوهات ومقترحات حسب الصف، ملفات طلاب، مفضلة، بحث موحد، تحديثات صامتة، و156 قناة معتمدة",
-  "signature": "YKziRIeh1YnZ96w76r70RGTf0vvMiHymMtooh00QsTz2Mu7HiFDzG/I4KmnNYtT9OYoFQ4mBNZzoRSsjD67DAQ=="
+  "version": "1.8.1",
+  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.8.1/DreamBrowser.exe",
+  "sha256": "83458fe2f9170873f5c5667404bb5529e4d46d1ce6301bb44d54b327391a494b",
+  "notes": "مواقعي المسموحة: إضافة وحذف وتبديل أماكن بالسحب أو الأسهم لكل طالب، ومفضلة قنوات بجانب مفضلة الفيديوهات",
+  "signature": "iBsMTWGs0uCo4QdDU3/xm7iN3EZpY7Tk4j0qnB0pH6o4CtTtuNKI6lIFvVW9rmaktBBO3EUYifIOKWKXUVVcCA=="
 }
