@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedAt": "2026-12-14",
   "allowedDomains": [
     "elkheta.com",
@@ -5064,8 +5064,47 @@
           "madhhab": null
         }
       ]
+    },
+    {
+      "id": "elbarbary24-azhar-exams",
+      "name": "امتحانات الازهر ٢٠٢٧",
+      "url": "https://www.youtube.com/@elbarbary24",
+      "handle": "@elbarbary24",
+      "channelId": null,
+      "identifiers": [
+        "@elbarbary24",
+        "https://www.youtube.com/@elbarbary24"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elbarbary24",
+      "notes": "Azhar exams/revision all stages (primary, prep, secondary); channel page verified 2026-12-14, added with Mohamed explicit approval 2026-12-14. Note: some titles use exam-leak clickbait style.",
+      "assignments": [
+        {
+          "grade": "primary_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "امتحانات ومراجعات الأزهر: كل المراحل",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "امتحانات ومراجعات الأزهر: كل المراحل",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_azhari",
+          "subject": "all_subjects",
+          "subjectAr": "امتحانات ومراجعات الأزهر: كل المراحل",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "gxliLRh2hFBu9rEKe1ZIyXc8y5yF78BsMH61s4nB/qvdFcfSOabhP33z7rq4Vnx2t2UgqjPEeE+F4ZCyo4V5BQ=="
+  "signature": "iDBdPg9rWgfdY9aY1Fk3ODtTgDPS4dnursaeXCxrrXyhJUM6tWqQuDC5O7hpW8shkLAYfdeKTPpY3fLp0CcfAw=="
 }
