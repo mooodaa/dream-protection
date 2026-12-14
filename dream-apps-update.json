@@ -1,15 +1,15 @@
 {
-  "control": {
-    "versionCode": 17,
-    "versionName": "1.7.3",
-    "apkUrl": "https://github.com/mooodaa/dream-protection/releases/download/dream-apps-1.7.3/dream-control.apk",
-    "sha256": "dafd8ad4b912b38728da625a3f7f961df05c451cc79b232a59b25c9180c90a6c"
-  },
   "child": {
-    "versionCode": 8,
-    "versionName": "1.3.3",
-    "apkUrl": "https://github.com/mooodaa/dream-protection/releases/download/dream-apps-1.7.3/dream-mobile.apk",
-    "sha256": "5b2ca7149ac2277b566514a67e2b0af6f617b1d1de0f2be2eb9ca941c399697b"
+    "apkUrl": "https://github.com/mooodaa/dream-protection/releases/download/dream-apps-1.7.4/dream-mobile.apk",
+    "sha256": "3f0d9388ec9984af027958db0abc3a3629d740a4c0eb6595b93592590abbf661",
+    "versionCode": 9,
+    "versionName": "1.3.4"
   },
-  "signature": "Ysn+JrfugD7wghptsG4qISBNMCs0q0qnQtJg525NqSdlj9eYYzYOlkYU+bcrYhNbju+ABH8/jV7ztBiDDVZMAw=="
+  "control": {
+    "apkUrl": "https://github.com/mooodaa/dream-protection/releases/download/dream-apps-1.7.4/dream-control.apk",
+    "sha256": "2aae8d0e7d198f8ab739eabf0f4fec2fddebb74419cd91537b764afbf0caac0c",
+    "versionCode": 18,
+    "versionName": "1.7.4"
+  },
+  "signature": "oaLXKUZJ6h0ZkeZuRGlWaR4oGQ7V9WDRI9SQi2/EIVDO1W8KNjkRs82a9HPHGdAh1O7m6Y1F1bQhy9BWFYQsBQ=="
 }
