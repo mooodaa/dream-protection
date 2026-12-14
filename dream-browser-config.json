@@ -1,12 +1,19 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-14",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
     "hesas.eg",
     "ekb.eg",
-    "moe.gov.eg"
+    "moe.gov.eg",
+    "elschoola.com",
+    "nafham.com",
+    "nagwa.com",
+    "net-alem.com",
+    "nawabegh.org",
+    "hnzakronline.com",
+    "azhar.gov.eg"
   ],
   "linkSourceDomains": [
     "elkheta.com"
@@ -51,6 +58,46 @@
     {
       "name": "يوتيوب المعتمد",
       "url": "dream://youtube"
+    },
+    {
+      "name": "المكتبة الإلكترونية",
+      "url": "https://ellibrary.moe.gov.eg/"
+    },
+    {
+      "name": "التعليم الإلكتروني",
+      "url": "https://moe.gov.eg/elearningenterypage/e-learning/"
+    },
+    {
+      "name": "بوابة التعليم الفني",
+      "url": "https://tech.moe.gov.eg/"
+    },
+    {
+      "name": "الاسكوله",
+      "url": "https://elschoola.com/"
+    },
+    {
+      "name": "نفهم",
+      "url": "https://www.nafham.com/"
+    },
+    {
+      "name": "نجوى",
+      "url": "https://www.nagwa.com/"
+    },
+    {
+      "name": "نتعلم (الجيزة)",
+      "url": "https://net-alem.com/"
+    },
+    {
+      "name": "نوابغ التعليم",
+      "url": "https://nawabegh.org/"
+    },
+    {
+      "name": "هنذاكر أونلاين",
+      "url": "https://hnzakronline.com/"
+    },
+    {
+      "name": "بوابة الأزهر",
+      "url": "https://www.azhar.gov.eg/"
     }
   ],
   "youtubeChannels": [
@@ -3410,8 +3457,1021 @@
           "madhhab": null
         }
       ]
+    },
+    {
+      "id": "moe-edu-stream",
+      "name": "MoE Egypt Edu Stream — مكتبة فيديوهات وزارة التربية والتعليم",
+      "url": "https://youtube.com/c/MoEEgyptEduStream",
+      "handle": "@MoEEgyptEduStream",
+      "channelId": null,
+      "identifiers": [
+        "@MoEEgyptEduStream",
+        "https://youtube.com/c/MoEEgyptEduStream"
+      ],
+      "evidenceUrl": "https://youtube.com/c/MoEEgyptEduStream",
+      "notes": "Official Ministry of Education video library; verified 2026-12-14: primary 3 and prep 3 lessons, secondary revision keywords.",
+      "assignments": [
+        {
+          "grade": "grade3_primary",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elschoola",
+      "name": "El Schoola - الاسكوله",
+      "url": "https://www.youtube.com/@elschoola",
+      "handle": "@elschoola",
+      "channelId": null,
+      "identifiers": [
+        "@elschoola",
+        "https://www.youtube.com/@elschoola"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@elschoola",
+      "notes": "Egyptian curriculum platform since 2016, all stages; channel page verified 2026-12-14. Site elschoola.com.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "nt3lm",
+      "name": "منصة نتعلم التعليمية",
+      "url": "https://www.youtube.com/@nt3lm",
+      "handle": "@nt3lm",
+      "channelId": null,
+      "identifiers": [
+        "@nt3lm",
+        "https://www.youtube.com/@nt3lm"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@nt3lm",
+      "notes": "Egyptian curriculum platform channel; verified 2026-12-14. Giza official free platform site net-alem.com added as domain.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "altaasis-alsalim",
+      "name": "التأسيس السليم",
+      "url": "https://www.youtube.com/@altaasis-alsalim",
+      "handle": "@altaasis-alsalim",
+      "channelId": null,
+      "identifiers": [
+        "@altaasis-alsalim",
+        "https://www.youtube.com/@altaasis-alsalim"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@altaasis-alsalim",
+      "notes": "Primary and preparatory Arabic/math, Egyptian new curriculum; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "grade5_primary",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "grade5_primary",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "arabic",
+          "subjectAr": "لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "hnzakr-online",
+      "name": "هنذاكر أونلاين",
+      "url": "https://www.youtube.com/c/Hnzakronline",
+      "handle": "@Hnzakronline",
+      "channelId": null,
+      "identifiers": [
+        "@Hnzakronline",
+        "https://www.youtube.com/c/Hnzakronline"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/Hnzakronline",
+      "notes": "Secondary platform (Arabic and languages), all subjects; channel and site hnzakronline.com verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "الثانوي والبكالوريا: جميع المواد",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "official-azhar-eg",
+      "name": "الأزهر الشريف (القناة الرسمية)",
+      "url": "https://www.youtube.com/@officialazhareg",
+      "handle": "@officialazhareg",
+      "channelId": null,
+      "identifiers": [
+        "@officialazhareg",
+        "https://www.youtube.com/@officialazhareg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/@officialazhareg",
+      "notes": "Official Al-Azhar channel; general official/religious content, NOT curriculum lessons. Verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "prep2_azhari",
+          "subject": "religion_islamic",
+          "subjectAr": "محتوى رسمي عام: أخبار وتلاوات وفعاليات",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_azhari",
+          "subject": "religion_islamic",
+          "subjectAr": "محتوى رسمي عام: أخبار وتلاوات وفعاليات",
+          "track": "azhari",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "reda-el-farouk",
+      "name": "Reda El Farouk - رضا الفاروق",
+      "url": "https://www.youtube.com/channel/UC7fHSfm6zxGJYC-P7RMzX7w",
+      "handle": null,
+      "channelId": "UC7fHSfm6zxGJYC-P7RMzX7w",
+      "identifiers": [
+        "UC7fHSfm6zxGJYC-P7RMzX7w",
+        "https://www.youtube.com/channel/UC7fHSfm6zxGJYC-P7RMzX7w"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC7fHSfm6zxGJYC-P7RMzX7w",
+      "notes": "Arabic, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 ثانوي وبكالوريا: لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "abdullah-alshahawy",
+      "name": "عبدالله الشهاوي",
+      "url": "https://www.youtube.com/channel/UCM3DOof443ZI1AYcFJA4dfw",
+      "handle": "@abdullahalshahawy",
+      "channelId": "UCM3DOof443ZI1AYcFJA4dfw",
+      "identifiers": [
+        "UCM3DOof443ZI1AYcFJA4dfw",
+        "@abdullahalshahawy",
+        "https://www.youtube.com/channel/UCM3DOof443ZI1AYcFJA4dfw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCM3DOof443ZI1AYcFJA4dfw",
+      "notes": "Arabic, three secondary years and baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 ثانوي وبكالوريا: لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "fraed-lughawiya",
+      "name": "فرائد لغوية",
+      "url": "https://www.youtube.com/c/ahmedthemar",
+      "handle": "@fraed",
+      "channelId": null,
+      "identifiers": [
+        "@fraed",
+        "https://www.youtube.com/c/ahmedthemar"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/ahmedthemar",
+      "notes": "Arabic grammar/morphology (Ahmed Hussein), general not tied to a specific school year; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "nahw",
+          "subjectAr": "نحو وصرف (علوم لغة عربية عامة)",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohamed-safwat",
+      "name": "محمد صفوت",
+      "url": "https://www.youtube.com/channel/UC0Lvrc1aWXchqfHgYvHYnTQ",
+      "handle": null,
+      "channelId": "UC0Lvrc1aWXchqfHgYvHYnTQ",
+      "identifiers": [
+        "UC0Lvrc1aWXchqfHgYvHYnTQ",
+        "https://www.youtube.com/channel/UC0Lvrc1aWXchqfHgYvHYnTQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC0Lvrc1aWXchqfHgYvHYnTQ",
+      "notes": "Arabic for secondary; channel description also mentions occasional general content. Verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي: لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "osama-ezzeldin",
+      "name": "الخبير أسامة عز الدين",
+      "url": "https://www.youtube.com/c/osamaezzeldin",
+      "handle": "@osamaezzeldin",
+      "channelId": null,
+      "identifiers": [
+        "@osamaezzeldin",
+        "https://www.youtube.com/c/osamaezzeldin"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/osamaezzeldin",
+      "notes": "Arabic, secondary stage; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي: لغة عربية",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "englishawy",
+      "name": "Mahmoud Radwan - إنجلشاوي",
+      "url": "https://www.youtube.com/channel/UCndPJfSCMRiJTI2QuCqjn_Q",
+      "handle": null,
+      "channelId": "UCndPJfSCMRiJTI2QuCqjn_Q",
+      "identifiers": [
+        "UCndPJfSCMRiJTI2QuCqjn_Q",
+        "https://www.youtube.com/channel/UCndPJfSCMRiJTI2QuCqjn_Q"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCndPJfSCMRiJTI2QuCqjn_Q",
+      "notes": "English, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: إنجليزي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "amr-ragab",
+      "name": "مستر عمرو رجب",
+      "url": "https://www.youtube.com/channel/UCFealOLWiNbK2fPESrBqz9Q",
+      "handle": "@amroragab",
+      "channelId": "UCFealOLWiNbK2fPESrBqz9Q",
+      "identifiers": [
+        "UCFealOLWiNbK2fPESrBqz9Q",
+        "@amroragab",
+        "https://www.youtube.com/channel/UCFealOLWiNbK2fPESrBqz9Q"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCFealOLWiNbK2fPESrBqz9Q",
+      "notes": "English, prep 3 and secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "prep3_general",
+          "subject": "all_subjects",
+          "subjectAr": "3 إعدادي: إنجليزي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: إنجليزي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "hatem-samika",
+      "name": "حاتم سميكه",
+      "url": "https://www.youtube.com/channel/UCLHZSQcWCQznA72if-A46Rw",
+      "handle": null,
+      "channelId": "UCLHZSQcWCQznA72if-A46Rw",
+      "identifiers": [
+        "UCLHZSQcWCQznA72if-A46Rw",
+        "https://www.youtube.com/channel/UCLHZSQcWCQznA72if-A46Rw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCLHZSQcWCQznA72if-A46Rw",
+      "notes": "English, Egyptian secondary curriculum years 1-3; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 ثانوي: إنجليزي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mostafa-elsakka-fr",
+      "name": "اللغة الفرنسية مع مسيو مصطفى السقا",
+      "url": "https://www.youtube.com/channel/UCQfAMSUvezWkMWzluhhMjtQ",
+      "handle": null,
+      "channelId": "UCQfAMSUvezWkMWzluhhMjtQ",
+      "identifiers": [
+        "UCQfAMSUvezWkMWzluhhMjtQ",
+        "https://www.youtube.com/channel/UCQfAMSUvezWkMWzluhhMjtQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCQfAMSUvezWkMWzluhhMjtQ",
+      "notes": "French, secondary/baccalaureate and Azhari exam solving; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: فرنساوي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "hussein-elgabalawy",
+      "name": "El-Gabalawy Channel — مسيو حسين الجبلاوي",
+      "url": "https://www.youtube.com/c/ElGabalawyChannel",
+      "handle": "@ElGabalawyChannel",
+      "channelId": null,
+      "identifiers": [
+        "@ElGabalawyChannel",
+        "https://www.youtube.com/c/ElGabalawyChannel"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/ElGabalawyChannel",
+      "notes": "French, secondary/baccalaureate. Requested as حسن الجبلاوي; actual channel teacher is حسين الجبلاوي. Verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: فرنساوي",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "hossam-eldin-mostafa",
+      "name": "هير حسام الدين مصطفى",
+      "url": "https://www.youtube.com/channel/UCd9AIpBicGnLf0ULCbft5pg",
+      "handle": null,
+      "channelId": "UCd9AIpBicGnLf0ULCbft5pg",
+      "identifiers": [
+        "UCd9AIpBicGnLf0ULCbft5pg",
+        "https://www.youtube.com/channel/UCd9AIpBicGnLf0ULCbft5pg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCd9AIpBicGnLf0ULCbft5pg",
+      "notes": "German, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: ألماني",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "khaled-elfeky",
+      "name": "Herr Khaled Elfeky",
+      "url": "https://www.youtube.com/channel/UCHCKc8UfFp1i8Y5Ko_g1hoA",
+      "handle": null,
+      "channelId": "UCHCKc8UfFp1i8Y5Ko_g1hoA",
+      "identifiers": [
+        "UCHCKc8UfFp1i8Y5Ko_g1hoA",
+        "https://www.youtube.com/channel/UCHCKc8UfFp1i8Y5Ko_g1hoA"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCHCKc8UfFp1i8Y5Ko_g1hoA",
+      "notes": "German teacher channel (listed under German teachers; videos solve 3rd secondary exams/homework); verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "3 ثانوي: ألماني",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "essam-khattab",
+      "name": "هير عصام خطاب",
+      "url": "https://www.youtube.com/channel/UCE5f07f1pmxpPXJmwyRpCiQ",
+      "handle": null,
+      "channelId": "UCE5f07f1pmxpPXJmwyRpCiQ",
+      "identifiers": [
+        "UCE5f07f1pmxpPXJmwyRpCiQ",
+        "https://www.youtube.com/channel/UCE5f07f1pmxpPXJmwyRpCiQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCE5f07f1pmxpPXJmwyRpCiQ",
+      "notes": "German, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: ألماني",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "hossam-khalil-physics",
+      "name": "Mr. Hossam Khalil - HKh Physics — حسام خليل",
+      "url": "https://www.youtube.com/c/HKhPhysics",
+      "handle": "@hkhphysics",
+      "channelId": null,
+      "identifiers": [
+        "@hkhphysics",
+        "https://www.youtube.com/c/HKhPhysics"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/HKhPhysics",
+      "notes": "Physics, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: فيزياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohamed-abdelmaaboud",
+      "name": "Mr Mohamed AbdelMaaboud — محمد عبد المعبود",
+      "url": "https://www.youtube.com/c/MrMohamedAbdelMaaboud",
+      "handle": "@mr.abdelmaaboud",
+      "channelId": "UCuFTsaKokXaSn3LlbvA9tdg",
+      "identifiers": [
+        "UCuFTsaKokXaSn3LlbvA9tdg",
+        "@mr.abdelmaaboud",
+        "https://www.youtube.com/c/MrMohamedAbdelMaaboud"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/MrMohamedAbdelMaaboud",
+      "notes": "Physics, secondary/baccalaureate, general and Azhari; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: فيزياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohsen-elhussini",
+      "name": "Mohsen Elhussini — محسن الحسيني",
+      "url": "https://www.youtube.com/c/MohsenElhussini",
+      "handle": "@mohsenelhussini",
+      "channelId": null,
+      "identifiers": [
+        "@mohsenelhussini",
+        "https://www.youtube.com/c/MohsenElhussini"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/MohsenElhussini",
+      "notes": "Physics, secondary; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي: فيزياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "marwa-abdelsattar",
+      "name": "Miss Marwa Abdel Sattar — مروة عبدالستار",
+      "url": "https://www.youtube.com/channel/UC6eL-HD095c7k7rERMhL40g",
+      "handle": null,
+      "channelId": "UC6eL-HD095c7k7rERMhL40g",
+      "identifiers": [
+        "UC6eL-HD095c7k7rERMhL40g",
+        "https://www.youtube.com/channel/UC6eL-HD095c7k7rERMhL40g"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC6eL-HD095c7k7rERMhL40g",
+      "notes": "Physics, baccalaureate 2 and secondary 3; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "2 بكالوريا و3 ثانوي: فيزياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elmohandes-physics",
+      "name": "المُهندس في الفيزياء",
+      "url": "https://www.youtube.com/channel/UCPVwKngruOv9E-GSCIhBHTQ",
+      "handle": null,
+      "channelId": "UCPVwKngruOv9E-GSCIhBHTQ",
+      "identifiers": [
+        "UCPVwKngruOv9E-GSCIhBHTQ",
+        "https://www.youtube.com/channel/UCPVwKngruOv9E-GSCIhBHTQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCPVwKngruOv9E-GSCIhBHTQ",
+      "notes": "Physics, general and Azhari secondary years 1-3; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 ثانوي عام وأزهري: فيزياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohamed-abdelgwad",
+      "name": "أ/محمد عبدالجواد",
+      "url": "https://www.youtube.com/channel/UC86Lxry5JBmZBjTtxcdBLDQ",
+      "handle": "@magfullmark",
+      "channelId": "UC86Lxry5JBmZBjTtxcdBLDQ",
+      "identifiers": [
+        "UC86Lxry5JBmZBjTtxcdBLDQ",
+        "@magfullmark",
+        "https://www.youtube.com/channel/UC86Lxry5JBmZBjTtxcdBLDQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC86Lxry5JBmZBjTtxcdBLDQ",
+      "notes": "Chemistry, secondary; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي: كيمياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "abdullah-habashy",
+      "name": "د. عبدالله حبشي - Abdullah Habashy",
+      "url": "https://www.youtube.com/channel/UCVqrKqIE0r5y-26JVofr79w",
+      "handle": null,
+      "channelId": "UCVqrKqIE0r5y-26JVofr79w",
+      "identifiers": [
+        "UCVqrKqIE0r5y-26JVofr79w",
+        "https://www.youtube.com/channel/UCVqrKqIE0r5y-26JVofr79w"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCVqrKqIE0r5y-26JVofr79w",
+      "notes": "Chemistry, secondary years 1-3 general/Azhari/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 ثانوي عام وأزهر وبكالوريا: كيمياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohamed-ayman-bio",
+      "name": "Dr Mohamed Ayman - د.محمد أيمن",
+      "url": "https://www.youtube.com/channel/UChF4j3TSfNn3fu_WfhUw6aw",
+      "handle": null,
+      "channelId": "UChF4j3TSfNn3fu_WfhUw6aw",
+      "identifiers": [
+        "UChF4j3TSfNn3fu_WfhUw6aw",
+        "https://www.youtube.com/channel/UChF4j3TSfNn3fu_WfhUw6aw"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UChF4j3TSfNn3fu_WfhUw6aw",
+      "notes": "Biology, geology and integrated science, general/Azhari secondary; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي عام وأزهري: أحياء وجيولوجيا وعلوم متكاملة",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "abdelwahab-hamdy",
+      "name": "د عبدالوهاب حمدي | Doctor HOopa",
+      "url": "https://www.youtube.com/channel/UCXceg9MyHvjO5qU8dN6ptow",
+      "handle": null,
+      "channelId": "UCXceg9MyHvjO5qU8dN6ptow",
+      "identifiers": [
+        "UCXceg9MyHvjO5qU8dN6ptow",
+        "https://www.youtube.com/channel/UCXceg9MyHvjO5qU8dN6ptow"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCXceg9MyHvjO5qU8dN6ptow",
+      "notes": "Biology, secondary; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي: أحياء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "sameh-ahmed-bio",
+      "name": "Sameh Ahmed - سامح احمد",
+      "url": "https://www.youtube.com/c/samehahmedBiologist",
+      "handle": "@samehahmedbiologist",
+      "channelId": null,
+      "identifiers": [
+        "@samehahmedbiologist",
+        "https://www.youtube.com/c/samehahmedBiologist"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/samehahmedBiologist",
+      "notes": "Biology general/Azhari secondary, some geology; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي عام وأزهري: أحياء (وجيولوجيا)",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "magdy-elharras",
+      "name": "كنوز الجيولوجيا-مجدي الهراس",
+      "url": "https://www.youtube.com/channel/UCXKR-oLtbQxNnlcWfckv1xQ",
+      "handle": null,
+      "channelId": "UCXKR-oLtbQxNnlcWfckv1xQ",
+      "identifiers": [
+        "UCXKR-oLtbQxNnlcWfckv1xQ",
+        "https://www.youtube.com/channel/UCXKR-oLtbQxNnlcWfckv1xQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCXKR-oLtbQxNnlcWfckv1xQ",
+      "notes": "Geology, secondary; latest visible uploads were old at check. Verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي: جيولوجيا",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "saad-abdelmawgod",
+      "name": "مستر سعد عبدالموجود",
+      "url": "https://www.youtube.com/c/saadabdelmawgod",
+      "handle": "@saadabdelmawgod",
+      "channelId": null,
+      "identifiers": [
+        "@saadabdelmawgod",
+        "https://www.youtube.com/c/saadabdelmawgod"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/saadabdelmawgod",
+      "notes": "Math, general/Azhari secondary; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي عام وأزهري: رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "yalla-nefham-math",
+      "name": "يلا نفهم math — مستر أحمد سرور",
+      "url": "https://www.youtube.com/channel/UCmTe6AzfR17JRCymQadVSOg",
+      "handle": "@مستر-احمد-سرور",
+      "channelId": "UCmTe6AzfR17JRCymQadVSOg",
+      "identifiers": [
+        "UCmTe6AzfR17JRCymQadVSOg",
+        "@مستر-احمد-سرور",
+        "https://www.youtube.com/channel/UCmTe6AzfR17JRCymQadVSOg"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCmTe6AzfR17JRCymQadVSOg",
+      "notes": "Math preparatory and secondary 1-3 plus statistics; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "prep2_general",
+          "subject": "math",
+          "subjectAr": "رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        },
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–3 ثانوي: رياضيات وإحصاء",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "konoz-math",
+      "name": "مستر محمد سعد | كنوز الرياضيات",
+      "url": "https://www.youtube.com/channel/UCtnJ4zCO00bQ-jHwYSxB5oA",
+      "handle": null,
+      "channelId": "UCtnJ4zCO00bQ-jHwYSxB5oA",
+      "identifiers": [
+        "UCtnJ4zCO00bQ-jHwYSxB5oA",
+        "https://www.youtube.com/channel/UCtnJ4zCO00bQ-jHwYSxB5oA"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCtnJ4zCO00bQ-jHwYSxB5oA",
+      "notes": "Math, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "ahmed-elfawakhry",
+      "name": "ذاكرلي رياضيات - مستر احمد الفواخري",
+      "url": "https://www.youtube.com/channel/UCwosrv5OsO8ex3wHlpuh76Q",
+      "handle": null,
+      "channelId": "UCwosrv5OsO8ex3wHlpuh76Q",
+      "identifiers": [
+        "UCwosrv5OsO8ex3wHlpuh76Q",
+        "https://www.youtube.com/channel/UCwosrv5OsO8ex3wHlpuh76Q"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCwosrv5OsO8ex3wHlpuh76Q",
+      "notes": "Math, secondary 1-2 at least; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "1–2 ثانوي: رياضيات",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "elpasha-history",
+      "name": "ElPasha - الباشا (محمد سعد)",
+      "url": "https://www.youtube.com/c/ElPasha",
+      "handle": "@ElPasha",
+      "channelId": null,
+      "identifiers": [
+        "@ElPasha",
+        "https://www.youtube.com/c/ElPasha"
+      ],
+      "evidenceUrl": "https://www.youtube.com/c/ElPasha",
+      "notes": "History, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: تاريخ",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mostafa-arafa",
+      "name": "مصطفي عرفه - Mostafa Arafa",
+      "url": "https://www.youtube.com/channel/UCQDl850oOl1oT96thoAK60Q",
+      "handle": null,
+      "channelId": "UCQDl850oOl1oT96thoAK60Q",
+      "identifiers": [
+        "UCQDl850oOl1oT96thoAK60Q",
+        "https://www.youtube.com/channel/UCQDl850oOl1oT96thoAK60Q"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCQDl850oOl1oT96thoAK60Q",
+      "notes": "History, secondary 3; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "3 ثانوي: تاريخ",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohamed-sallam-geo",
+      "name": "محمد سلام - Mohamed Sallam",
+      "url": "https://www.youtube.com/channel/UC5o6fAtWX-y9uowQ6An6BuA",
+      "handle": null,
+      "channelId": "UC5o6fAtWX-y9uowQ6An6BuA",
+      "identifiers": [
+        "UC5o6fAtWX-y9uowQ6An6BuA",
+        "https://www.youtube.com/channel/UC5o6fAtWX-y9uowQ6An6BuA"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC5o6fAtWX-y9uowQ6An6BuA",
+      "notes": "Geography secondary 2-3, recent baccalaureate history videos; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "2–3 ثانوي: جغرافيا (وتاريخ بكالوريا)",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "hany-zaghloul",
+      "name": "الامبراطور فى الجغرافيا والتاريخ مع هانى زغلول",
+      "url": "https://www.youtube.com/channel/UCXVlTA3ESwlFLOHxW053A5w",
+      "handle": null,
+      "channelId": "UCXVlTA3ESwlFLOHxW053A5w",
+      "identifiers": [
+        "UCXVlTA3ESwlFLOHxW053A5w",
+        "https://www.youtube.com/channel/UCXVlTA3ESwlFLOHxW053A5w"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCXVlTA3ESwlFLOHxW053A5w",
+      "notes": "History and geography, secondary/baccalaureate; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا: تاريخ وجغرافيا",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "mohamed-ali-philosophy",
+      "name": "الدكتور محمد علي (في الفلسفة وعلم النفس)",
+      "url": "https://www.youtube.com/channel/UCr_aEVjmMSHm19p2wq3cxfQ",
+      "handle": null,
+      "channelId": "UCr_aEVjmMSHm19p2wq3cxfQ",
+      "identifiers": [
+        "UCr_aEVjmMSHm19p2wq3cxfQ",
+        "https://www.youtube.com/channel/UCr_aEVjmMSHm19p2wq3cxfQ"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UCr_aEVjmMSHm19p2wq3cxfQ",
+      "notes": "Literary subjects history/philosophy/psychology, small channel; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي: تاريخ وفلسفة وعلم نفس",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
+    },
+    {
+      "id": "taha-ramadan",
+      "name": "طه رمضان _ فلسفة وعلم نفس",
+      "url": "https://www.youtube.com/channel/UC2iJcGbBHoJB3Zf9FKUrV3A",
+      "handle": null,
+      "channelId": "UC2iJcGbBHoJB3Zf9FKUrV3A",
+      "identifiers": [
+        "UC2iJcGbBHoJB3Zf9FKUrV3A",
+        "https://www.youtube.com/channel/UC2iJcGbBHoJB3Zf9FKUrV3A"
+      ],
+      "evidenceUrl": "https://www.youtube.com/channel/UC2iJcGbBHoJB3Zf9FKUrV3A",
+      "notes": "Philosophy, logic and psychology, secondary/baccalaureate/Azhari; verified 2026-12-14.",
+      "assignments": [
+        {
+          "grade": "secondary_baccalaureate",
+          "subject": "all_subjects",
+          "subjectAr": "ثانوي وبكالوريا وأزهر: فلسفة ومنطق وعلم نفس",
+          "track": "shared",
+          "priority": "alternative",
+          "madhhab": null
+        }
+      ]
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "Av0NDmuWhqVpYKPIWrGQpWiPnJFJIAE20ooprVQjA7q2Iu/mR5UgJETmGHZlVCJ9D0AJCiFfb+Sfxkp14LpYCg=="
+  "signature": "/+8n/hf+cOccKVpOrdx7Crsa4nFQvQ8iCcP8ZFBMQ+OsZAOHwv/c8pfQrJsVefUJxj6K2Zfc9vxqCBKQiUQHDQ=="
 }
