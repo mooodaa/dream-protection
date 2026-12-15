@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-14",
+  "version": 11,
+  "updatedAt": "2026-12-16T00:22:19.156314+02:00",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -3276,29 +3276,6 @@
       ]
     },
     {
-      "id": "gomaaelsayed",
-      "name": "القيصر - Gomaa El Sayed",
-      "url": "https://www.youtube.com/@GomaaElSayed",
-      "handle": "@GomaaElSayed",
-      "channelId": null,
-      "identifiers": [
-        "@GomaaElSayed",
-        "https://www.youtube.com/@GomaaElSayed"
-      ],
-      "evidenceUrl": "https://www.youtube.com/@GomaaElSayed",
-      "notes": "Added 2026-12-14 after Mohamed approval; verified in development plan research. 2–3: جغرافيا",
-      "assignments": [
-        {
-          "grade": "secondary_baccalaureate",
-          "subject": "all_subjects",
-          "subjectAr": "2–3: جغرافيا",
-          "track": "shared",
-          "priority": "alternative",
-          "madhhab": null
-        }
-      ]
-    },
-    {
       "id": "osamaelgabry8344",
       "name": "الجابري في علم النفس والفلسفة",
       "url": "https://www.youtube.com/@osamaelgabry8344",
@@ -5153,5 +5130,5 @@
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "/JI9ioZsLJE25FMIZUdYilFs/Ne7oq0MlvB7h6SYLGNBOsAsyW+JzlJKmptCBPGf6W8/GtZpbYm6PxaQI+YwAg=="
+  "signature": "cONXxxcZxZOn1+Hz5+d8v220kit6B0wRVT+J5ebAcecGkZomv5y66WP+VFjwIWAEXgK87Cor/2/2OMmeD3uoCw=="
 }
