@@ -6,10 +6,10 @@
     "versionName": "1.3.6"
   },
   "control": {
-    "apkUrl": "https://github.com/mooodaa/dream-protection/releases/download/dream-apps-1.7.6/dream-control.apk",
-    "sha256": "c83f73ca42532453485bead7618c0c09f4435b3d2d8003b42985049bec4fd39c",
-    "versionCode": 20,
-    "versionName": "1.7.6"
+    "apkUrl": "https://github.com/mooodaa/dream-protection/releases/download/dream-apps-1.7.8/dream-control.apk",
+    "sha256": "e9864f9dd3b4dab22a031ec9746c51b7c2a64fcbf8ca4dd52c0e7bf37546a592",
+    "versionCode": 22,
+    "versionName": "1.7.8"
   },
-  "signature": "BnYy3uLRlVa97/U2L1fGorCFree4lM+yWFpY2LnxB/eoQYKYx7TbvSdbe22AMXc8Wqw/bqj365hbQ4gfM8mfDw=="
+  "signature": "M+IfkkvhUoBJadkiMSkGlo7AXI/pYNH8bxOjMEMeVwGn8/0VxEdcdC5nlbmTNsWLLS/9paAIdi07Slh2UzOgDw=="
 }
