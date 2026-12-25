@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-16T00:22:19.156314+02:00",
+  "version": 12,
+  "updatedAt": "2026-12-25T00:54:03.623952+00:00",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5127,8 +5127,14 @@
           "madhhab": null
         }
       ]
+    },
+    {
+      "name": "ذاكر مع زويل",
+      "url": "https://www.youtube.com/@zwyl",
+      "handle": "@zwyl",
+      "channelId": "UCHhcZeRf_KZR_EkD-jEZBXw"
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "cONXxxcZxZOn1+Hz5+d8v220kit6B0wRVT+J5ebAcecGkZomv5y66WP+VFjwIWAEXgK87Cor/2/2OMmeD3uoCw=="
+  "signature": "pSco9sUCxcJpTdMY98MVgalmA5WlUjKjIZr+CQwQ+y7UMq4TgUD2G0bR1FBKYqrBZrhar1RMyrM2CFitU9ljAw=="
 }
