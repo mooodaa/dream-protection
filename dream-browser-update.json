@@ -1,7 +1,7 @@
 {
-  "version": "1.8.3",
-  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.8.3/DreamBrowser.exe",
-  "sha256": "6c4e6a99132827eaedbfb39e17b231a9b9202b9aa397b2ffa7945d33eb6e86ee",
-  "notes": "تشجيع الصلاة: مواقيت صلاة دون نت وتنبيه واستراحة صلاة، سجل صلاة ونقاط وسلسلة لكل طالب، صفحة صلاتي بالأذكار وتعليم الوضوء والصلاة، قسم الصلاة والسيرة، تذكير الجمعة ورمضان",
-  "signature": "O94kkV2hALIHzB8yxwnnbkvuMP+V38UKYxwWnKlBSf25L37N+geNIYB0CTggAV/pkha1lHmP5lubmvIURai3Bw=="
+  "version": "1.8.4",
+  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.8.4/DreamBrowser.exe",
+  "sha256": "cbb57b07081b12a569481978a6f9677acbd4a22126efad62f58ddcc61e33220d",
+  "notes": "إصلاح تجديد الصلاة اليومي: مواقيت الصلاة وسجل الصلوات وآية اليوم تتجدد تلقائيًا عند بداية يوم جديد حتى لو المتصفح فضل مفتوح",
+  "signature": "jUqYrh3nfSu5TOsO3YGId3CBuI43CviQu4d3NGoHzQroxRNB73RqpCwVJDYkQRXSzOAmRDL06aiFdM0evi/+BA=="
 }
