@@ -1,7 +1,7 @@
 {
-  "version": "1.8.4",
-  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.8.4/DreamBrowser.exe",
-  "sha256": "cbb57b07081b12a569481978a6f9677acbd4a22126efad62f58ddcc61e33220d",
-  "notes": "إصلاح تجديد الصلاة اليومي: مواقيت الصلاة وسجل الصلوات وآية اليوم تتجدد تلقائيًا عند بداية يوم جديد حتى لو المتصفح فضل مفتوح",
-  "signature": "jUqYrh3nfSu5TOsO3YGId3CBuI43CviQu4d3NGoHzQroxRNB73RqpCwVJDYkQRXSzOAmRDL06aiFdM0evi/+BA=="
+  "version": "1.8.5",
+  "url": "https://github.com/mooodaa/dream-protection/releases/download/v1.8.5/DreamBrowser.exe",
+  "sha256": "2b72ca189de9eb0c30d12bee4fdf8a61647bf2ed1beae50f1b745914c1cfffea",
+  "notes": "إصلاح ثغرة الرجوع: زرار الرجوع والتقدم بقى يتخطى أي فيديو محظور أو من قناة غير معتمدة في سجل التصفح، وأي هبوط على فيديو غير معتمد من السجل بيقف ويتحول للقناة",
+  "signature": "a4RyPnX3CSkAzs5tRSlEx5G6K+Gyg2XZja85qSW6+33YHEEDrsDuo3zGb4iz3jtYWQ5uBE1moyN19SJeZHczCA=="
 }
