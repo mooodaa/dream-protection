@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2027-01-01T02:12:46.252265+00:00",
+  "version": 15,
+  "updatedAt": "2027-01-01T02:13:57.518861+00:00",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5145,8 +5145,14 @@
       "url": "https://www.youtube.com/@jewels_of_the_quran-u1j",
       "handle": "@jewels_of_the_quran-u1j",
       "channelId": null
+    },
+    {
+      "name": "سلام الروح",
+      "url": "https://www.youtube.com/@salaamalrouh",
+      "handle": "@salaamalrouh",
+      "channelId": "UCqCvCPgJtI_Qlbjxbyw5dtg"
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "olHtn5VYODgu7v+jQcoyRddtALmT7+7PcTFpsumJN4L3c5x1QfJ1jLWaysVeOSIL/24igwC5thmOk97HK2CCAQ=="
+  "signature": "DznQ36/xxY/VWxdJ/+ZMivd6oTf4DTUl0fDIvON89fP5HipToettgeGUzgDFwq5lG3OcWjuGYG47o7Zt2OtOBg=="
 }
