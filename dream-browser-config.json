@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2027-01-01T02:16:03Z",
+  "version": 18,
+  "updatedAt": "2027-01-01T04:03:48Z",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5163,8 +5163,14 @@
       "url": "https://www.youtube.com/@ahmedamer-4373",
       "handle": "@ahmedamer-4373",
       "channelId": null
+    },
+    {
+      "name": "قصة في آية",
+      "url": "https://www.youtube.com/@qissahfiayah",
+      "handle": "@qissahfiayah",
+      "channelId": null
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "JucFOH5jJ+3rNQAcOwkx2f7/OD4wLIHDEijy5d/724c67aQRbs9sINbWNuZJh6uwU0CgnlyrWaAIBSXoKcaOCQ=="
+  "signature": "DQn1rsZdl/N8/oWhlScWlNDpVbzd5MSzBbanRHTaDOSJmJcTRFRG+xz39NPsW/5flc2hqDiA8olvOPoW+EdKAQ=="
 }
