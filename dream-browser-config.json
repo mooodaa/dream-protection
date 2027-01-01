@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-25T00:54:03.623952+00:00",
+  "version": 13,
+  "updatedAt": "2027-01-01T02:11:43.445394+00:00",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5133,8 +5133,14 @@
       "url": "https://www.youtube.com/@zwyl",
       "handle": "@zwyl",
       "channelId": "UCHhcZeRf_KZR_EkD-jEZBXw"
+    },
+    {
+      "name": "أحمد العزب",
+      "url": "https://www.youtube.com/@ahelazab",
+      "handle": "@ahelazab",
+      "channelId": "UCAhQ6OE0QwGmoIKdQFwTn2w"
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "pSco9sUCxcJpTdMY98MVgalmA5WlUjKjIZr+CQwQ+y7UMq4TgUD2G0bR1FBKYqrBZrhar1RMyrM2CFitU9ljAw=="
+  "signature": "MFPr4Lgrg2nn9Hio9LfinwDLEKl5ZcnpLqcl7rG2jWpW2Tzf8wZvrBK+6TjhR2enHupJAbz8Y+IlTwB5678BDQ=="
 }
