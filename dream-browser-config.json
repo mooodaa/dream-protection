@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2027-01-01T02:11:43.445394+00:00",
+  "version": 14,
+  "updatedAt": "2027-01-01T02:12:46.252265+00:00",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5139,8 +5139,14 @@
       "url": "https://www.youtube.com/@ahelazab",
       "handle": "@ahelazab",
       "channelId": "UCAhQ6OE0QwGmoIKdQFwTn2w"
+    },
+    {
+      "name": "جواهر القرآن",
+      "url": "https://www.youtube.com/@jewels_of_the_quran-u1j",
+      "handle": "@jewels_of_the_quran-u1j",
+      "channelId": null
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "MFPr4Lgrg2nn9Hio9LfinwDLEKl5ZcnpLqcl7rG2jWpW2Tzf8wZvrBK+6TjhR2enHupJAbz8Y+IlTwB5678BDQ=="
+  "signature": "olHtn5VYODgu7v+jQcoyRddtALmT7+7PcTFpsumJN4L3c5x1QfJ1jLWaysVeOSIL/24igwC5thmOk97HK2CCAQ=="
 }
