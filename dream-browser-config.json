@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updatedAt": "2027-01-01T02:13:57.518861+00:00",
+  "version": 16,
+  "updatedAt": "2027-01-01T02:14:30.077206+00:00",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5151,8 +5151,14 @@
       "url": "https://www.youtube.com/@salaamalrouh",
       "handle": "@salaamalrouh",
       "channelId": "UCqCvCPgJtI_Qlbjxbyw5dtg"
+    },
+    {
+      "name": "وثائقية أحداث وحقائق روايات",
+      "url": "https://www.youtube.com/@efnetwork",
+      "handle": "@efnetwork",
+      "channelId": "UC8UMer6lHgbnj6XCNQIL-Pw"
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "DznQ36/xxY/VWxdJ/+ZMivd6oTf4DTUl0fDIvON89fP5HipToettgeGUzgDFwq5lG3OcWjuGYG47o7Zt2OtOBg=="
+  "signature": "uy86d+856UWsArE1L47MZDCcqy7DOaqtV9XVGRSKUK/zQNRIrj2gMK1uo+HwFivbXL1IwRlFoWIVHxxDf3x7AA=="
 }
