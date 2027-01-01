@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2027-01-01T02:14:30.077206+00:00",
+  "version": 17,
+  "updatedAt": "2027-01-01T02:16:03Z",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5157,8 +5157,14 @@
       "url": "https://www.youtube.com/@efnetwork",
       "handle": "@efnetwork",
       "channelId": "UC8UMer6lHgbnj6XCNQIL-Pw"
+    },
+    {
+      "name": "الشيخ أحمد عامر",
+      "url": "https://www.youtube.com/@ahmedamer-4373",
+      "handle": "@ahmedamer-4373",
+      "channelId": null
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "uy86d+856UWsArE1L47MZDCcqy7DOaqtV9XVGRSKUK/zQNRIrj2gMK1uo+HwFivbXL1IwRlFoWIVHxxDf3x7AA=="
+  "signature": "JucFOH5jJ+3rNQAcOwkx2f7/OD4wLIHDEijy5d/724c67aQRbs9sINbWNuZJh6uwU0CgnlyrWaAIBSXoKcaOCQ=="
 }
