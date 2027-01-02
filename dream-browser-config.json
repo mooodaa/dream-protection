@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2027-01-01T04:03:48Z",
+  "version": 19,
+  "updatedAt": "2027-01-02T04:55:23Z",
   "allowedDomains": [
     "elkheta.com",
     "madrasetnaplus.eg",
@@ -5169,8 +5169,14 @@
       "url": "https://www.youtube.com/@qissahfiayah",
       "handle": "@qissahfiayah",
       "channelId": null
+    },
+    {
+      "name": "عربيتو - Mr. mahmoud Adel",
+      "url": "https://www.youtube.com/@mr.mahmoud_adel",
+      "handle": "@mr.mahmoud_adel",
+      "channelId": "UCTWxDxMHmWr8P51Lhv71D4A"
     }
   ],
   "allowApprovedShorts": true,
-  "signature": "DQn1rsZdl/N8/oWhlScWlNDpVbzd5MSzBbanRHTaDOSJmJcTRFRG+xz39NPsW/5flc2hqDiA8olvOPoW+EdKAQ=="
+  "signature": "KXNDexeE9kyKKKC2/cSzxm1L4sRTWplapa5lLY6pgzMpojBQIouVwMHgpgRw2RE3aeh/BKLdMRUU6e5N+RYqDA=="
 }
